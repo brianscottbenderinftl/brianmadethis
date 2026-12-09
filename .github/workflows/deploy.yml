@@ -1,0 +1,35 @@
+# Publishes brianmadethis.com.
+#   push to main    -> the live site, IONOS folder /brianmadethis
+#   push to sandbox -> a private preview at brianmadethis.com/sb-f1fd7501b5c91d43/ (hidden from search engines)
+# Everything in site/ is uploaded as it is. Uploads go only into /brianmadethis, never anywhere else on the web space.
+name: Publish to IONOS
+on:
+  push:
+    branches: [main, sandbox]
+concurrency: { group: publish-${{ github.ref_name }}, cancel-in-progress: false }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get install -y -qq lftp >/dev/null
+      - name: Mark the preview as hidden from search engines
+        if: github.ref_name == 'sandbox'
+        run: |
+          find site -name '*.html' -exec sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' {} +
+          printf 'User-agent: *\nDisallow: /\n' > site/robots.txt
+      - name: Upload to IONOS
+        env:
+          HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          USER_NAME: ${{ secrets.IONOS_SFTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.IONOS_SFTP_PASSWORD }}
+          SITE_DIR: /brianmadethis
+          PREVIEW: sb-f1fd7501b5c91d43
+        run: |
+          if [ "$GITHUB_REF_NAME" = "main" ]; then DEST="$SITE_DIR"; WHERE=LIVE; else DEST="$SITE_DIR/$PREVIEW"; WHERE=PREVIEW; fi
+          case "$DEST" in /brianmadethis|/brianmadethis/*) ;; *) echo "Refusing to upload outside /brianmadethis"; exit 1;; esac
+          lftp -c "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30;
+            open --env-password -u $USER_NAME sftp://$HOST;
+            mkdir -p -f $DEST; cd $DEST;
+            mirror -R --no-perms --exclude-glob .git* site ."
+          echo "Published to the $WHERE ($DEST)"
