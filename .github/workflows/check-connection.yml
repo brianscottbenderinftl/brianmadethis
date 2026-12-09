@@ -1,0 +1,17 @@
+# One-time test: logs in to IONOS with the saved secrets and lists folder NAMES only. Uploads nothing.
+name: Check IONOS connection
+on:
+  push:
+    branches: [setup-check]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get install -y -qq lftp >/dev/null
+      - env:
+          HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          USER_NAME: ${{ secrets.IONOS_SFTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.IONOS_SFTP_PASSWORD }}
+        run: |
+          echo "Host set: $([ -n "$HOST" ] && echo yes || echo NO)  User set: $([ -n "$USER_NAME" ] && echo yes || echo NO)  Password set: $([ -n "$LFTP_PASSWORD" ] && echo yes || echo NO)"
+          lftp -c "set sftp:auto-confirm yes; set net:max-retries 2; set net:timeout 20; open --env-password -u $USER_NAME sftp://$HOST; echo LOGIN-OK; pwd; echo FOLDERS:; cls -1 /"
