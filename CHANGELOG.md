@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Portrait beside the headline
+
+- Brian's photograph now sits to the right of the "Brian Made This." headline: him in a cap at dusk with the Washington Monument lit behind him. It is a new file, `site/img/brian-portrait.webp`, made from his own picture at 985 by 1000 pixels and 80KB, with a thin magenta edge and a soft magenta glow so it reads as part of the palette.
+- The headline area is now two columns on wide screens and one column below 880 pixels, where the photograph drops under the two buttons and stops at 400 pixels wide. No sideways scrolling at 320, 360, 390, 768, 900, 1280 or 1600 pixels wide.
+- The headline is a little smaller than before so it stays on one line next to the picture. The photograph carries a short description for screen readers: "Brian Bender in a cap at dusk, with the Washington Monument lit up behind him."
+- Nothing else on the page moved.
+
 ## 2026-12-09 (sandbox) — Cyberpunk palette
 
 - The page now wears the Cyberpunk theme Brian picked from 21st.dev (also by Serafim): near-black indigo behind everything, card panels a shade lighter, hot magenta for the seal, the eyebrow line, the word "Made" and the main button, and neon cyan for links, small labels and the second button. A magenta-to-cyan bar runs across the very top, and each card carries a magenta bar on its top edge. Cards lift and glow cyan when the pointer is over them. Corners are 8px, the theme's own setting.
