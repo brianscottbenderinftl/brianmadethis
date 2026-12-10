@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Civics Cram Session moved to Teaching Resources
+
+- The Civics Cram Session card moved from Projects into Teaching Resources, right after the Civics Lesson Builder, since it belongs with the other classroom resources. Its picture (the game board) and its link are unchanged; its small label now reads "Florida M/J Civics · Review Games" to match the builder card beside it.
+- A row that would otherwise end with one card, with empty space beside it, now lets that card run the full width with the picture beside the text (screens 900 pixels and wider). The Projects section, now down to Alien Attack alone, gets the same treatment, so neither section ends in blank space.
+- Nothing else on the page changed.
+
 ## 2026-12-09 (sandbox) — Civics Cram card shows the game board
 
 - The picture on the Civics Cram Session card in Projects is now the Civics Showdown game board itself (four topic columns, point tiles 100 to 500, running score for three teams) instead of the start screen with the three game buttons. Taken from the live game at ahousedividing.net/civics/cram/; the card's wording and its link are unchanged. The old start-screen picture was removed from the site.
