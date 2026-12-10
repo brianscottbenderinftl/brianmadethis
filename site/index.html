@@ -3,37 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brian Made This · Brian Bender</title>
-<meta name="description" content="Free history teaching resources made by Brian Bender, M.Ed., Ed.S.">
+<title>Brian Made This · Teaching Resources and Projects by Brian Bender</title>
+<meta name="description" content="Free history and civics teaching resources, interactive lessons and standalone projects made by Brian Bender, M.Ed., Ed.S.">
+<meta property="og:title" content="Brian Made This">
+<meta property="og:description" content="Free history and civics teaching resources, interactive lessons and standalone projects made by Brian Bender, M.Ed., Ed.S.">
+<meta property="og:url" content="https://brianmadethis.com/">
+<meta property="og:image" content="https://brianmadethis.com/img/long-fuse.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238a2b2b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23faf7f0' text-anchor='middle'%3EBB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Brian Bender","honorificSuffix":"M.Ed., Ed.S.","url":"https://brianmadethis.com/","sameAs":["https://www.linkedin.com/in/brianscottbenderftl/","https://thelongfuse.net","https://ahousedividing.net"]}</script>
 <style>
- :root{--ink:#2b241b;--paper:#f6efdc;--red:#7c2928;--muted:#5b5243}
+ :root{--paper:#faf7f0;--card:#fffdf8;--ink:#1f1b16;--muted:#5a5148;--red:#8a2b2b;--teal:#1d4e5a;--line:#e6ddcc;
+  --serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
  *{box-sizing:border-box}
- body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 "EB Garamond",Georgia,serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px}
- main{max-width:640px;text-align:center}
- h1{font:400 clamp(40px,8vw,64px)/1.1 "IM Fell English",Georgia,serif;margin:0 0 6px}
- .rule{width:120px;height:1px;background:var(--red);margin:18px auto;opacity:.6}
- p{margin:0 0 14px}
- .soon{font-style:italic;color:var(--muted)}
- ul{list-style:none;padding:0;margin:22px 0}
- li{margin:8px 0}
+ html{scroll-behavior:smooth}
+ @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+ body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--sans)}
  a{color:var(--red)}
- a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
- footer{margin-top:28px;font-size:16px;color:var(--muted)}
+ a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+ .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:6px;z-index:9}
+ .skip:focus{left:12px}
+ .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+ header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:22px 0}
+ .mark{white-space:nowrap}
+ @media (max-width:620px){nav.top-nav{width:100%;gap:18px;border-top:1px solid var(--line);padding-top:8px}nav.top-nav a{font-size:15px}}
+ .mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:600 19px var(--serif)}
+ .seal{width:40px;height:40px;border-radius:50%;background:var(--red);color:var(--paper);display:grid;place-items:center;font:600 15px/1 var(--serif);letter-spacing:.02em}
+ nav.top-nav{display:flex;gap:22px;flex-wrap:wrap}
+ nav.top-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+ nav.top-nav a:hover{border-color:var(--red)}
+ .hero{padding:56px 0 64px;border-bottom:1px solid var(--line)}
+ .eyebrow{font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+ h1{font:400 clamp(48px,9vw,104px)/.98 var(--serif);letter-spacing:-.02em;margin:0 0 22px}
+ h1 em{color:var(--red)}
+ .lede{font-size:clamp(19px,2.2vw,23px);max-width:680px;color:var(--muted);margin:0 0 30px}
+ .btns{display:flex;gap:14px;flex-wrap:wrap}
+ .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:17px;min-height:44px}
+ .btn.solid{background:var(--ink);color:var(--paper)}
+ .btn.solid:hover{background:var(--red)}
+ .btn.line{border:2px solid var(--ink);color:var(--ink)}
+ .btn.line:hover{border-color:var(--red);color:var(--red)}
+ section{padding:64px 0}
+ h2{font:400 clamp(32px,4.5vw,46px)/1.1 var(--serif);margin:0 0 10px}
+ .sec-lede{color:var(--muted);max-width:640px;margin:0 0 34px}
+ .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+ @media (max-width:760px){.grid{grid-template-columns:1fr}}
+ .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+ .card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -22px rgb(31 27 22 / .45)}
+ .card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+ .card-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+ .tag{font:600 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin:0}
+ h3{font:600 26px/1.2 var(--serif);margin:0}
+ .card p.desc{margin:0;color:var(--muted);flex:1}
+ .card a.go{align-self:flex-start;margin-top:10px;font-weight:600;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:1px}
+ .soon{border:2px dashed var(--line);border-radius:14px;padding:34px 28px;text-align:center;color:var(--muted);background:transparent}
+ .soon p{margin:0 auto;max-width:560px}
+ .about{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:start}
+ @media (max-width:760px){.about{grid-template-columns:1fr;gap:20px}}
+ .about p{margin:0 0 16px}
+ .contact{background:var(--ink);color:var(--paper);border-radius:18px;padding:42px 36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+ .contact h2{color:var(--paper)}
+ .contact p{margin:0;color:#d9d0c1;max-width:520px}
+ .contact .btn.solid{background:var(--paper);color:var(--ink)}
+ .contact .btn.solid:hover{background:#f2d9c9}
+ .contact .btn.line{border-color:var(--paper);color:var(--paper)}
+ .contact a:focus-visible{outline-color:#f2d9c9}
+ footer{padding:34px 0 44px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+ footer a{color:var(--muted)}
 </style>
 </head>
 <body>
-<main>
- <h1>Brian Made This</h1>
- <p>Free history teaching resources by Brian Bender, M.Ed., Ed.S.</p>
- <div class="rule" aria-hidden="true"></div>
- <p class="soon">A new home for all of them is on its way. In the meantime:</p>
- <ul>
-  <li><a href="https://thelongfuse.net">The Long Fuse, 1763–1776</a></li>
-  <li><a href="https://ahousedividing.net">A House Dividing, 1820–1861</a></li>
- </ul>
- <footer><a href="https://www.linkedin.com/in/brianscottbenderftl/" target="_blank" rel="noopener">Brian Bender on LinkedIn</a></footer>
+<a class="skip" href="#main">Skip to the Content</a>
+<div class="wrap">
+ <header class="top">
+  <a class="mark" href="#top" aria-label="Brian Made This, back to the top"><span class="seal" aria-hidden="true">BB</span>Brian Made This</a>
+  <nav class="top-nav" aria-label="Sections">
+   <a href="#work">Resources</a>
+   <a href="#projects">Projects</a>
+   <a href="#about">About</a>
+   <a href="#contact">Contact</a>
+  </nav>
+ </header>
+</div>
+
+<main id="main">
+ <div class="wrap">
+  <div class="hero" id="top">
+   <p class="eyebrow">Brian Bender, M.Ed., Ed.S.</p>
+   <h1>Brian <em>Made</em> This.</h1>
+   <p class="lede">Free history and civics teaching resources, interactive lessons, and projects that stand on their own, all in one place.</p>
+   <div class="btns">
+    <a class="btn solid" href="#work">See the Work</a>
+    <a class="btn line" href="#about">About Brian</a>
+   </div>
+  </div>
+ </div>
+
+ <section id="work" aria-labelledby="work-h">
+  <div class="wrap">
+   <h2 id="work-h">Teaching Resources</h2>
+   <p class="sec-lede">Free sites for teachers and students, built from primary sources and ready to use in class.</p>
+   <div class="grid">
+    <article class="card">
+     <img src="img/long-fuse.webp" alt="The Long Fuse title card: a printing machine turning newspapers into a timeline from 1763 to 1776." width="900" height="473" loading="lazy">
+     <div class="card-body">
+      <p class="tag">American Revolution · 1763–1776</p>
+      <h3>The Long Fuse</h3>
+      <p class="desc">When did the King know? When did the colonists know? An interactive five-lane timeline of the road to revolution, with news-crossing times, primary sources, lesson plans and a student view.</p>
+      <a class="go" href="https://thelongfuse.net">Visit The Long Fuse <span aria-hidden="true">↗</span></a>
+     </div>
+    </article>
+    <article class="card">
+     <img src="img/house-dividing.webp" alt="A House Dividing title card." width="900" height="473" loading="lazy">
+     <div class="card-body">
+      <p class="tag">Coming of the Civil War · 1820–1861</p>
+      <h3>A House Dividing</h3>
+      <p class="desc">Free interactive lessons on the causes of the Civil War for middle school, high school and AP U.S. History: a timeline, a cause-and-effect map, historical maps, primary sources and a lesson builder for teachers.</p>
+      <a class="go" href="https://ahousedividing.net">Visit A House Dividing <span aria-hidden="true">↗</span></a>
+     </div>
+    </article>
+    <article class="card">
+     <img src="img/raleigh-letters.webp" alt="The Raleigh Letters title card." width="900" height="473" loading="lazy">
+     <div class="card-body">
+      <p class="tag">Investigation · Williamsburg, 1769–1774</p>
+      <h3>The Raleigh Letters</h3>
+      <p class="desc">Can a government be run from a tavern? A classroom investigation in primary sources: read the documents in the Raleigh Tavern’s rooms, collect evidence, and defend a verdict.</p>
+      <a class="go" href="https://thelongfuse.net/theraleighletters/">Open the Investigation <span aria-hidden="true">↗</span></a>
+     </div>
+    </article>
+    <article class="card">
+     <img src="img/civics.webp" alt="Civics Lesson Builder title card showing a printed student packet." width="900" height="473" loading="lazy">
+     <div class="card-body">
+      <p class="tag">Florida M/J Civics · Grade 7</p>
+      <h3>Civics Lesson Builder</h3>
+      <p class="desc">Pick a benchmark, choose from over 100 approved primary sources and 1,000 reading and source-analysis questions, and print a lesson plan, student packet and assessment.</p>
+      <a class="go" href="https://ahousedividing.net/civics/">Build a Lesson <span aria-hidden="true">↗</span></a>
+     </div>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
+   <h2 id="projects-h">Projects</h2>
+   <p class="sec-lede">Work that stands on its own, outside the history sites.</p>
+   <div class="soon"><p>New projects will appear here as they are finished.</p></div>
+  </div>
+ </section>
+
+ <section id="about" aria-labelledby="about-h">
+  <div class="wrap about">
+   <h2 id="about-h">About Brian</h2>
+   <div>
+    <p>Brian Bender, M.Ed., Ed.S., is a history educator who designs free teaching resources for social studies classrooms. His sites turn primary sources into timelines, investigations and ready-to-teach lessons, so teachers can spend less time preparing and more time teaching.</p>
+    <p>The Long Fuse and A House Dividing make up the Bender History Suite, and each resource is free to use.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+   <div class="contact">
+    <div>
+     <h2 id="contact-h">Get in Touch</h2>
+     <p>Questions, ideas or feedback on any of these resources are always welcome.</p>
+    </div>
+    <div class="btns">
+     <a class="btn solid" href="https://www.linkedin.com/in/brianscottbenderftl/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+     <a class="btn line" href="https://www.buymeacoffee.com/brianbender" target="_blank" rel="noopener">Buy Me a Coffee</a>
+    </div>
+   </div>
+  </div>
+ </section>
 </main>
+
+<div class="wrap">
+ <footer>
+  <span>© 2026 Brian Bender, M.Ed., Ed.S.</span>
+  <span>Part of the Bender History Suite · <a href="https://thelongfuse.net">The Long Fuse</a> · <a href="https://ahousedividing.net">A House Dividing</a></span>
+ </footer>
+</div>
 </body>
 </html>
