@@ -28,7 +28,7 @@
   --serif:"Fraunces",Georgia,serif;--sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif}
  *{box-sizing:border-box}
  html{scroll-behavior:smooth}
- @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.alien-lids{opacity:0}}
+ @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.alien-lids .lid{transform:scaleY(0)}}
  body{margin:0;background:radial-gradient(900px 520px at 12% -6%,rgb(255 0 200/.16),transparent 70%),radial-gradient(820px 520px at 92% -4%,rgb(0 255 204/.14),transparent 70%),var(--paper);color:var(--ink);font:18px/1.6 var(--sans)}
  body::before{content:"";position:fixed;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--red),var(--teal));z-index:50}
  a{color:var(--teal)}
@@ -75,9 +75,12 @@
  .alien-fig{position:relative;display:block;line-height:0}
  .alien-head{position:absolute;inset:0;display:block;transform-origin:82% 83%;animation:alien-sway 7.5s ease-in-out infinite;will-change:transform}
  .alien-head img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border:0}
- .alien-head img.alien-lids{opacity:0;animation:alien-blink 7.2s ease-in-out infinite}
+ /* Eyelids drawn like the game's: each lid slides down over its eye from the top, then lifts; the top eye trails a beat behind. */
+ .alien-lids{position:absolute;inset:0;width:100%;height:100%;display:block}
+ .alien-lids .lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:alien-blink 6.3s ease-in-out infinite}
+ .alien-lids .lid.third{animation-delay:.11s}
  @keyframes alien-sway{0%,100%{transform:rotate(-1.1deg) translateY(0)}50%{transform:rotate(1.2deg) translateY(-1.4%)}}
- @keyframes alien-blink{0%,44%,100%{opacity:0}45.8%,46.6%{opacity:1}48.2%{opacity:0}54.6%,55.4%{opacity:1}57%{opacity:0}}
+ @keyframes alien-blink{0%,91%,100%{transform:scaleY(0)}94%{transform:scaleY(1)}97%{transform:scaleY(0)}}
  .card-body{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
  @media (min-width:900px){
   /* A row that would end with a single card: let it fill the width, picture beside the text. */
@@ -202,7 +205,7 @@
       <img src="img/alien-attack.webp" alt="Alien Attack title screen: a green alien in a space helmet watches flying saucers beam down over the Capitol dome." width="900" height="473" loading="lazy">
       <span class="alien-head" aria-hidden="true">
        <img src="img/alien-head.webp" alt="" width="900" height="473" loading="lazy">
-       <img class="alien-lids" src="img/alien-lids.webp" alt="" width="900" height="473" loading="lazy">
+       <svg class="alien-lids" viewBox="0 0 900 473" preserveAspectRatio="xMidYMid slice" focusable="false"><defs><linearGradient id="alienLidFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa64e"/><stop offset=".7" stop-color="#6b7f36"/><stop offset=".9" stop-color="#3a4a1c"/><stop offset="1" stop-color="#1f2a10"/></linearGradient><pattern id="alienLidDots" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="1.5" cy="1.5" r=".65" fill="#24300f" fill-opacity=".32"/></pattern></defs><clipPath id="alienEye0"><ellipse cx="716.5" cy="177.5" rx="31" ry="17.3" transform="rotate(-5 716.5 177.5)"/></clipPath><g clip-path="url(#alienEye0)"><rect class="lid third" x="682.0" y="155.7" width="69" height="43.6" fill="url(#alienLidFill)"/><rect class="lid third" x="682.0" y="155.7" width="69" height="43.6" fill="url(#alienLidDots)"/></g><clipPath id="alienEye1"><ellipse cx="671" cy="221.5" rx="24.6" ry="17.3" transform="rotate(-9 671 221.5)"/></clipPath><g clip-path="url(#alienEye1)"><rect class="lid" x="642.9" y="199.7" width="56.2" height="43.6" fill="url(#alienLidFill)"/><rect class="lid" x="642.9" y="199.7" width="56.2" height="43.6" fill="url(#alienLidDots)"/></g><clipPath id="alienEye2"><ellipse cx="762.5" cy="212" rx="33" ry="17.9" transform="rotate(-7 762.5 212)"/></clipPath><g clip-path="url(#alienEye2)"><rect class="lid" x="726.0" y="189.6" width="73" height="44.8" fill="url(#alienLidFill)"/><rect class="lid" x="726.0" y="189.6" width="73" height="44.8" fill="url(#alienLidDots)"/></g></svg>
       </span>
      </span>
      <div class="card-body">

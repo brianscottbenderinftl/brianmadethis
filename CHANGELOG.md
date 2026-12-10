@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Alien Blinks Like He Does in the Game
+
+- The alien on the Alien Attack card now blinks the same way he does on the game's own title screen. Before, a blurry picture of closed eyes faded in and out over his face. Now each of his three eyes has a real eyelid in his skin colour, with a darker rim and a fine dot texture, that slides down over the eye from the top and lifts again. The top eye closes a split second after the other two, as in the game. He blinks about once every six seconds.
+- The eyelids are drawn by the page itself rather than taken from a picture, so they stay sharp at every screen size. The old closed-eyes picture (`img/alien-lids.webp`) was removed.
+- His head still sways as before. People who ask their device for less motion see him still, with his eyes open.
+
 ## 2026-12-09 (sandbox) — A Share Card for the Link
 
 - When the address is pasted into a text, an email, a post or a message, the preview now shows a card made for this site instead of a screenshot of The Long Fuse. The old tag pointed at `img/long-fuse.webp`, so the site looked like that one project.
