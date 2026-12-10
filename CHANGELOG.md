@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Case studies for The Raleigh Letters and Civics Cram Session
+
+- Two short case-study pages, one for each resource, at /work/raleigh-letters/ and /work/civics-cram-session/. Each runs about 230 words under four headings: The Classroom Problem, What I Built, What a Teacher Does With It, and What Changed. Every fact comes from the resource's own teacher manual (the Raleigh Letters page on The Long Fuse and the Civics Cram Session Teacher Manual); no classroom results were added, since none were supplied.
+- Each page uses the site's Cyberpunk colours and fonts, shows the resource's card picture, and ends with a button to open the resource and one back to the work. The credit (M.Ed., Ed.S., LinkedIn) is in the footer.
+- On the home page, the Raleigh Letters and Civics Cram Session cards each gained a second link, "Read the Case Study", beside the existing one.
+
 ## 2026-12-09 (sandbox) — The portrait is taped up
 
 - The photograph now looks taped to the page, following the reference Brian sent: a cream paper frame around the picture with a deeper lip along the bottom, tilted about a degree and a half, a strip of striped magenta tape across the top left corner and a shorter strip of striped cyan tape on the bottom right.
