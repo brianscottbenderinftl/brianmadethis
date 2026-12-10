@@ -5,3 +5,7 @@
 
 ## 2026-12-09 (sandbox) — First version of the site
 - brianmadethis.com becomes Brian's professional home: an introduction, his four teaching resources as cards (The Long Fuse, A House Dividing, The Raleigh Letters, the Civics Lesson Builder; pictures made from each site's own sharing picture, descriptions from each site's own summary), a Projects section for work outside the history sites (empty for now), a short About, and Get in Touch (LinkedIn, Buy Me a Coffee). Career details are left for Brian to supply.
+
+## 2026-12-09 — Alien Attack added; site published
+- **Alien Attack** (Brian's classroom civics game, one self-contained file as he supplied it) is at brianmadethis.com/alien-attack/, with a card in Projects. The card's picture is the game's own title banner. The game keeps its own "noindex" tag, so search engines leave it out.
+- Published to the live site at the owner's request.
