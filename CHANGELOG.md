@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Alien Attack Card Comes Alive
+
+- The alien on the Alien Attack card now blinks every few seconds and its head sways gently, so that card moves while the rest of the portfolio stays still.
+- Two small image layers do the work. `site/img/alien-head.webp` is a cut-out of the head with soft edges, so the head can turn a degree or two without showing a join. `site/img/alien-lids.webp` is a copy of the artwork with the eyes closed, faded in for about a fifth of a second to make the blink.
+- Nothing else in the picture changes: the title lettering, the saucers and the card border are untouched, and the card still links to the game.
+- Motion stops completely for anyone who has reduced motion switched on in their system settings, and the eyes stay open.
+- Weight: about 57 KB added (49 KB head layer, 7 KB eye layer). Both load lazily, so the rest of the page is not slowed.
+
 ## 2026-12-09 (sandbox) — One Projects section
 
 - Teaching Resources and Projects are now one section called Projects, holding all six cards in the same order: The Long Fuse, A House Dividing, The Raleigh Letters, Civics Lesson Builder, Civics Cram Session and Alien Attack. Nothing about the cards themselves changed, including the two "Read the Case Study" links.
