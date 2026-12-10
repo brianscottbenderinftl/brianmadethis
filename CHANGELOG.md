@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — The portrait is taped up
+
+- The photograph now looks taped to the page, following the reference Brian sent: a cream paper frame around the picture with a deeper lip along the bottom, tilted about a degree and a half, a strip of striped magenta tape across the top left corner and a shorter strip of striped cyan tape on the bottom right.
+- The tape is drawn with CSS, not added as image files, so it costs nothing to load and stays sharp at any size. Below 520 pixels wide the strips are pulled in and made smaller so they never push the page sideways; the page was measured at 320, 360, 390, 430, 520, 768, 900, 1280 and 1600 pixels and did not scroll sideways at any of them.
+- The photograph, its description for screen readers, and everything else on the page are unchanged.
+
 ## 2026-12-09 (sandbox) — Portrait beside the headline
 
 - Brian's photograph now sits to the right of the "Brian Made This." headline: him in a cap at dusk with the Washington Monument lit behind him. It is a new file, `site/img/brian-portrait.webp`, made from his own picture at 985 by 1000 pixels and 80KB, with a thin magenta edge and a soft magenta glow so it reads as part of the palette.
