@@ -1,10 +1,18 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — A real About Brian
+
+- The About section is now Brian's own account, in his words: eighth-grade U.S. history at New River Middle School, his route through Broward College and the American College of Education, the Ed.D. in Leadership he is working toward, the tavern question that became The Raleigh Letters, and his work on Fort Lauderdale's Education Advisory Committee and with LGBTQ+ organizations in South Florida.
+- Editing was limited to punctuation and paragraph breaks. The Raleigh Letters and The Long Fuse are now linked from the paragraph that mentions them.
+- Added a small fact block beside the heading (Teaches, Studying, Based in) drawn only from that paragraph, so the left column is not empty and a visitor who skims gets the basics. It can be removed without touching the text.
+- Nothing else on the page changed.
+
 ## 2026-12-09 (sandbox) — Case studies for The Raleigh Letters and Civics Cram Session
 
 - Two short case-study pages, one for each resource, at /work/raleigh-letters/ and /work/civics-cram-session/. Each runs about 230 words under four headings: The Classroom Problem, What I Built, What a Teacher Does With It, and What Changed. Every fact comes from the resource's own teacher manual (the Raleigh Letters page on The Long Fuse and the Civics Cram Session Teacher Manual); no classroom results were added, since none were supplied.
 - Each page uses the site's Cyberpunk colours and fonts, shows the resource's card picture, and ends with a button to open the resource and one back to the work. The credit (M.Ed., Ed.S., LinkedIn) is in the footer.
 - On the home page, the Raleigh Letters and Civics Cram Session cards each gained a second link, "Read the Case Study", beside the existing one.
+
 
 ## 2026-12-09 (sandbox) — The portrait is taped up
 
