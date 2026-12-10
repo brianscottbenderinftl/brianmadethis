@@ -4,7 +4,8 @@
 
 - When the address is pasted into a text, an email, a post or a message, the preview now shows a card made for this site instead of a screenshot of The Long Fuse. The old tag pointed at `img/long-fuse.webp`, so the site looked like that one project.
 - The card is a still copy of the top of the page, so a shared link looks like the site itself: the pink eyebrow, "Brian Made This." in Fraunces with "Made" in pink italic and its glow, the lede in its three lines, the two buttons, and the taped photo on the right at the same slight tilt, with the same pink and cyan striped tape.
-- It is `site/img/share-card.jpg` at 1200 × 630 and 125 KB. The photo is the same `brian-portrait.webp` the page uses; nothing new was drawn or invented.
+- The type is drawn from the same two font files the page itself loads (Fraunces and Source Sans 3 from Google Fonts), so the headline is the real Fraunces at the same optical size, not a look-alike.
+- It is `site/img/share-card.jpg` at 1200 × 630 and 117 KB. The photo is the same `brian-portrait.webp` the page uses; nothing new was drawn or invented.
 - The same file is named for Facebook and LinkedIn (Open Graph) and for X/Twitter, so every service that builds a preview picks up the same card.
 - Added the extras those services ask for: site name, page type, image size, a written description of the image for screen readers, and matching Twitter title and description.
 - Only the head of the page changed, plus one image added. Nothing that appears on the page moved.
