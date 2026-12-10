@@ -7,6 +7,7 @@
 - Nothing else in the picture changes: the title lettering, the saucers and the card border are untouched, and the card still links to the game.
 - Motion stops completely for anyone who has reduced motion switched on in their system settings, and the eyes stay open.
 - Weight: about 57 KB added (49 KB head layer, 7 KB eye layer). Both load lazily, so the rest of the page is not slowed.
+- Published to the live site on 2026-12-09 at Brian's request, together with the single Projects section.
 
 ## 2026-12-09 (sandbox) — One Projects section
 
@@ -14,6 +15,7 @@
 - The section lede now reads "Sites, investigations and classroom games I've built — free for teachers and students, ready to use in class."
 - The navigation drops the separate Resources link and keeps Projects, About and Contact. The "See the Work" button still jumps to the same place.
 - With six cards the rows fill evenly, so the wide single-card treatment at the bottom no longer appears.
+- Published to the live site on 2026-12-09 at Brian's request, together with the animated Alien Attack card.
 
 ## 2026-12-09 (sandbox) — Suite line removed from the footers
 
