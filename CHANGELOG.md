@@ -6,6 +6,7 @@
 - One deliberate departure from the theme: it pairs white text with the magenta button, which measures 3.4 to 1 and fails the 4.5 to 1 minimum. The button text is near-black instead, which measures 5.6 to 1, and the rest of the page was checked the same way (body text 16.8 to 1, grey text 8.9 to 1, cyan links 12.3 to 1, dark text on the cyan button 14.9 to 1, magenta text on the dark panel 5.2 to 1).
 - The two typefaces are unchanged: Fraunces and Source Sans 3 still carry the page. The tab icon now uses the same magenta and dark ink so it matches the seal.
 - No wording, picture or link changed. The dark mode of the theme is what is shown here; its light mode can be tried instead on request.
+- Published to the live site on 2026-12-09 at Brian's request.
 
 ## 2026-12-09 (sandbox) — Lagoon Gold colours and square corners
 
