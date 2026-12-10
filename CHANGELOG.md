@@ -9,6 +9,7 @@
 - The same file is named for Facebook and LinkedIn (Open Graph) and for X/Twitter, so every service that builds a preview picks up the same card.
 - Added the extras those services ask for: site name, page type, image size, a written description of the image for screen readers, and matching Twitter title and description.
 - Only the head of the page changed, plus one image added. Nothing that appears on the page moved.
+- Published to the live site on 2026-12-09 at Brian's request.
 
 ## 2026-12-09 (sandbox) — Alien Attack Card Comes Alive
 
