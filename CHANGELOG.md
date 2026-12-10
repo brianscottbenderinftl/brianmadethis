@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — School name removed from the About
+
+- At Brian's request, the About section names no school. It now says he teaches eighth-grade U.S. history in South Florida, and the fact block beside the heading says the same, with "Based in" changed to South Florida. His own sentence about the Fort Lauderdale Education Advisory Committee is unchanged.
+
 ## 2026-12-09 (sandbox) — A real About Brian
 
 - The About section is now Brian's own account, in his words: eighth-grade U.S. history at New River Middle School, his route through Broward College and the American College of Education, the Ed.D. in Leadership he is working toward, the tavern question that became The Raleigh Letters, and his work on Fort Lauderdale's Education Advisory Committee and with LGBTQ+ organizations in South Florida.
