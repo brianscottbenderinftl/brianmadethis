@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Saucer Beams Come Alive on the Alien Attack Card
+
+- The light beams under the three flying saucers on the Alien Attack card now move the way they do on the game's own title screen. Each beam sways gently under its saucer, flickers brighter and dimmer, sends glowing rings sliding down toward the ground and lifts small sparks back up, and a soft glow pulses at the bottom of each saucer.
+- The beams are copied from the game itself (same shapes, colours and timing) and lined up with the saucers in the card's picture by matching the two pictures. Like the game, the beams fade toward the left so the words stay easy to read.
+- People who ask their device for less motion see the plain picture with no moving beams.
+
 ## 2026-12-09 (sandbox) — Alien Blinks Like He Does in the Game
 
 - The alien on the Alien Attack card now blinks the same way he does on the game's own title screen. Before, a blurry picture of closed eyes faded in and out over his face. Now each of his three eyes has a real eyelid in his skin colour, with a darker rim and a fine dot texture, that slides down over the eye from the top and lifts again. The top eye closes a split second after the other two, as in the game. He blinks about once every six seconds.
