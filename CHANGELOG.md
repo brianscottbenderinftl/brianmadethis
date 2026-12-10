@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — City name softened in the About
+
+- One line changed at Brian's request: "I serve on Fort Lauderdale's Education Advisory Committee" is now "I serve on my city's Education Advisory Committee". The city name no longer appears anywhere on the site.
+
 ## 2026-12-09 (sandbox) — School name removed from the About
 
 - At Brian's request, the About section names no school. It now says he teaches eighth-grade U.S. history in South Florida, and the fact block beside the heading says the same, with "Based in" changed to South Florida. His own sentence about the Fort Lauderdale Education Advisory Committee is unchanged.
