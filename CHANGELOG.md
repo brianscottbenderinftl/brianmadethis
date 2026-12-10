@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — A Share Card for the Link
+
+- When the address is pasted into a text, an email, a post or a message, the preview now shows a card made for this site instead of a screenshot of The Long Fuse. The old tag pointed at `img/long-fuse.webp`, so the site looked like that one project.
+- The new card is `site/img/share-card.jpg` at 1200 × 630 (128 KB): his name and credentials, "Brian Made This." set in Fraunces, the one-line description, the address, and his Washington Monument photo on the right, all in the site's own colours.
+- The same file is named for Facebook and LinkedIn (Open Graph) and for X/Twitter, so every service that builds a preview picks up the same card.
+- Added the extras those services ask for: site name, page type, image size, a written description of the image for screen readers, and matching Twitter title and description.
+- Only the head of the page changed, plus one image added. Nothing that appears on the page moved.
+
 ## 2026-12-09 (sandbox) — Alien Attack Card Comes Alive
 
 - The alien on the Alien Attack card now blinks every few seconds and its head sways gently, so that card moves while the rest of the portfolio stays still.
