@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — One Projects section
+
+- Teaching Resources and Projects are now one section called Projects, holding all six cards in the same order: The Long Fuse, A House Dividing, The Raleigh Letters, Civics Lesson Builder, Civics Cram Session and Alien Attack. Nothing about the cards themselves changed, including the two "Read the Case Study" links.
+- The section lede now reads "Sites, investigations and classroom games I've built — free for teachers and students, ready to use in class."
+- The navigation drops the separate Resources link and keeps Projects, About and Contact. The "See the Work" button still jumps to the same place.
+- With six cards the rows fill evenly, so the wide single-card treatment at the bottom no longer appears.
+
 ## 2026-12-09 (sandbox) — Suite line removed from the footers
 
 - The line "Part of the Bender History Suite · The Long Fuse · A House Dividing" is gone from the footer. It was in three footers, so it came out of all three: the home page and the two case-study pages, which keeps them matching.
