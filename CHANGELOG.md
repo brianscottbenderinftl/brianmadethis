@@ -1,8 +1,8 @@
 # Changelog
 
-## 2026-12-10 (sandbox) — LGBTQ+ and Queer News Tonight Mentions Removed
+## 2026-12-10 (sandbox) — About Section Shortened
 
-- The About section no longer mentions working with LGBTQ+ organizations in South Florida or appearing on Queer News Tonight. The paragraph now reads: "Outside the classroom, I serve on my city’s Education Advisory Committee. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next."
+- The last paragraph of the About section now mentions only the Education Advisory Committee: "Outside the classroom, I serve on my city’s Education Advisory Committee. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next."
 - The older changelog entry that described the About section was trimmed to match.
 
 ## 2026-12-10 (sandbox) — Hot Pink Swapped for Electric Orange
