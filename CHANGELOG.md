@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Cyberpunk palette
+
+- The page now wears the Cyberpunk theme Brian picked from 21st.dev (also by Serafim): near-black indigo behind everything, card panels a shade lighter, hot magenta for the seal, the eyebrow line, the word "Made" and the main button, and neon cyan for links, small labels and the second button. A magenta-to-cyan bar runs across the very top, and each card carries a magenta bar on its top edge. Cards lift and glow cyan when the pointer is over them. Corners are 8px, the theme's own setting.
+- One deliberate departure from the theme: it pairs white text with the magenta button, which measures 3.4 to 1 and fails the 4.5 to 1 minimum. The button text is near-black instead, which measures 5.6 to 1, and the rest of the page was checked the same way (body text 16.8 to 1, grey text 8.9 to 1, cyan links 12.3 to 1, dark text on the cyan button 14.9 to 1, magenta text on the dark panel 5.2 to 1).
+- The two typefaces are unchanged: Fraunces and Source Sans 3 still carry the page. The tab icon now uses the same magenta and dark ink so it matches the seal.
+- No wording, picture or link changed. The dark mode of the theme is what is shown here; its light mode can be tried instead on request.
+
 ## 2026-12-09 (sandbox) — Lagoon Gold colours and square corners
 
 - The page now wears the Lagoon Gold theme Brian chose from 21st.dev (a free community theme by Serafim): a cool lagoon wash behind the page, deep teal for text, teal for links and the main button, and a clear gold for the small marks — the BB seal, the band across the very top of the page, and the Buy Me a Coffee button in the dark panel. Corners are square now, on cards, pictures and buttons, because the theme sets its corner radius to zero.
