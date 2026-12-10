@@ -9,3 +9,7 @@
 ## 2026-12-09 — Alien Attack added; site published
 - **Alien Attack** (Brian's classroom civics game, one self-contained file as he supplied it) is at brianmadethis.com/alien-attack/, with a card in Projects. The card's picture is the game's own title banner. The game keeps its own "noindex" tag, so search engines leave it out.
 - Published to the live site at the owner's request.
+
+## 2026-12-09 — Civics Cram Session added and published
+- A second copy of **Civics Cram Session** (the review games also on A House Dividing at ahousedividing.net/civics/cram/), from the single file Brian supplied, is at brianmadethis.com/civics-cram-session/, with a card in Projects. Its home address and single-player link now point to brianmadethis.com; its links back to the Civics Lesson Builder are unchanged. This copy does not receive updates made to the A House Dividing version; send a new file to refresh it.
+- Published to the live site at the owner's request.
