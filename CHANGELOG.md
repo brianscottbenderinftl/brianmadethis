@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Lagoon Gold colours and square corners
+
+- The page now wears the Lagoon Gold theme Brian chose from 21st.dev (a free community theme by Serafim): a cool lagoon wash behind the page, deep teal for text, teal for links and the main button, and a clear gold for the small marks — the BB seal, the band across the very top of the page, and the Buy Me a Coffee button in the dark panel. Corners are square now, on cards, pictures and buttons, because the theme sets its corner radius to zero.
+- The colours came from the theme's own list of values, light mode. Text on every background was checked for contrast before using it: body text is 16.3 to 1 against the page, smaller grey text 5.7 to 1, teal links 6.4 to 1, white on the teal button 6.5 to 1, and gold text on the dark panel 10.3 to 1, all above the 4.5 to 1 minimum.
+- The two typefaces are unchanged — the theme supplies colours and corners, and Fraunces and Source Sans 3 still fit it.
+- No wording, picture or link changed. Light mode only for now; the theme also has a dark version, which can be tried on request.
+
 ## 2026-12-09 (sandbox) — Civics Cram Session moved to Teaching Resources
 
 - The Civics Cram Session card moved from Projects into Teaching Resources, right after the Civics Lesson Builder, since it belongs with the other classroom resources. Its picture (the game board) and its link are unchanged; its small label now reads "Florida M/J Civics · Review Games" to match the builder card beside it.
