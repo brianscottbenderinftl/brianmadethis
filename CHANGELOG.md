@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 (sandbox) — LGBTQ+ and Queer News Tonight Mentions Removed
+
+- The About section no longer mentions working with LGBTQ+ organizations in South Florida or appearing on Queer News Tonight. The paragraph now reads: "Outside the classroom, I serve on my city’s Education Advisory Committee. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next."
+- The older changelog entry that described the About section was trimmed to match.
+
 ## 2026-12-10 (sandbox) — Hot Pink Swapped for Electric Orange
 
 - Every hot pink touch on the home page and the two project pages (Civics Cram Session and Raleigh Letters) is now a bright electric orange (#ff6b1a): the "BB" seal and browser-tab icon, the small eyebrow labels, the glowing italic "Made" in the headline, the pink half of the glowing stripe across the top, the soft glow in the top-left corner of the background, the "skip to content" button, and the striped tape on the photo.
@@ -63,7 +68,7 @@
 
 ## 2026-12-09 (sandbox) — A real About Brian
 
-- The About section is now Brian's own account, in his words: eighth-grade U.S. history at New River Middle School, his route through Broward College and the American College of Education, the Ed.D. in Leadership he is working toward, the tavern question that became The Raleigh Letters, and his work on Fort Lauderdale's Education Advisory Committee and with LGBTQ+ organizations in South Florida.
+- The About section is now Brian's own account, in his words: eighth-grade U.S. history at New River Middle School, his route through Broward College and the American College of Education, the Ed.D. in Leadership he is working toward, the tavern question that became The Raleigh Letters, and his work on Fort Lauderdale's Education Advisory Committee.
 - Editing was limited to punctuation and paragraph breaks. The Raleigh Letters and The Long Fuse are now linked from the paragraph that mentions them.
 - Added a small fact block beside the heading (Teaches, Studying, Based in) drawn only from that paragraph, so the left column is not empty and a visitor who skims gets the basics. It can be removed without touching the text.
 - Nothing else on the page changed.
