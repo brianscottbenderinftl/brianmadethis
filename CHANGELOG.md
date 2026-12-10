@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 (sandbox) — Civics Cram card shows the game board
+
+- The picture on the Civics Cram Session card in Projects is now the Civics Showdown game board itself (four topic columns, point tiles 100 to 500, running score for three teams) instead of the start screen with the three game buttons. Taken from the live game at ahousedividing.net/civics/cram/; the card's wording and its link are unchanged. The old start-screen picture was removed from the site.
+
 ## 2026-12-09 (sandbox)
 - Set up the site: a first "Brian Made This" page linking to The Long Fuse and A House Dividing, and publishing to IONOS (preview from `sandbox`, live from `main`).
 
