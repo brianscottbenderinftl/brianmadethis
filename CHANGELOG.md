@@ -4,6 +4,7 @@
 
 - The line "Part of the Bender History Suite · The Long Fuse · A House Dividing" is gone from the footer. It was in three footers, so it came out of all three: the home page and the two case-study pages, which keeps them matching.
 - The copyright line and, on the case-study pages, the LinkedIn link are untouched. Both sites are still linked from the resource cards.
+- Published to the live site on 2026-12-09 at Brian's request, together with the Cyberpunk palette, the taped portrait, the new About and the two case studies.
 
 ## 2026-12-09 (sandbox) — City name softened in the About
 
