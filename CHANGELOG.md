@@ -11,5 +11,9 @@
 - Published to the live site at the owner's request.
 
 ## 2026-12-09 — Civics Cram Session added and published
-- A second copy of **Civics Cram Session** (the review games also on A House Dividing at ahousedividing.net/civics/cram/), from the single file Brian supplied, is at brianmadethis.com/civics-cram-session/, with a card in Projects. Its home address and single-player link now point to brianmadethis.com; its links back to the Civics Lesson Builder are unchanged. This copy does not receive updates made to the A House Dividing version; send a new file to refresh it.
+- (Replaced the same day; see below.) A second copy of **Civics Cram Session** (the review games also on A House Dividing at ahousedividing.net/civics/cram/), from the single file Brian supplied, is at brianmadethis.com/civics-cram-session/, with a card in Projects. Its home address and single-player link now point to brianmadethis.com; its links back to the Civics Lesson Builder are unchanged. This copy does not receive updates made to the A House Dividing version; send a new file to refresh it.
 - Published to the live site at the owner's request.
+
+## 2026-12-09 — Civics Cram Session now links to A House Dividing
+- At the owner's request, the copy at /civics-cram-session/ was removed; the Civics Cram Session card now opens the original at ahousedividing.net/civics/cram/, so it always has the latest version.
+- Publishing now also removes files from IONOS that are no longer in the project (the live site never touches the preview folder), and the upload log lists what it added and removed.

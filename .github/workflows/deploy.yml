@@ -28,10 +28,12 @@ jobs:
           SITE_DIR: /brianmadethis
           PREVIEW: sb-f1fd7501b5c91d43
         run: |
-          if [ "$GITHUB_REF_NAME" = "main" ]; then DEST="$SITE_DIR"; WHERE=LIVE; else DEST="$SITE_DIR/$PREVIEW"; WHERE=PREVIEW; fi
+          # --delete removes files on IONOS that are no longer in site/. On the live site the preview folder (sb-...) is
+          # never touched.
+          if [ "$GITHUB_REF_NAME" = "main" ]; then DEST="$SITE_DIR"; WHERE=LIVE; KEEP="--exclude ^sb-[0-9a-f]+/"; else DEST="$SITE_DIR/$PREVIEW"; WHERE=PREVIEW; KEEP=""; fi
           case "$DEST" in /brianmadethis|/brianmadethis/*) ;; *) echo "Refusing to upload outside /brianmadethis"; exit 1;; esac
           lftp -c "set sftp:auto-confirm yes; set net:max-retries 3; set net:timeout 30;
             open --env-password -u $USER_NAME sftp://$HOST;
             mkdir -p -f $DEST; cd $DEST;
-            mirror -R --no-perms --exclude-glob .git* site ."
+            mirror -R -v --delete --no-perms --exclude-glob .git* $KEEP site ."
           echo "Published to the $WHERE ($DEST)"
