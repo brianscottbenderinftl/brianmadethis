@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10 (sandbox) — Hot Pink Swapped for Electric Orange
+
+- Every hot pink touch on the home page and the two project pages (Civics Cram Session and Raleigh Letters) is now a bright electric orange (#ff6b1a): the "BB" seal and browser-tab icon, the small eyebrow labels, the glowing italic "Made" in the headline, the pink half of the glowing stripe across the top, the soft glow in the top-left corner of the background, the "skip to content" button, and the striped tape on the photo.
+- The cyan stays, so the site now pairs orange with cyan, two colours that sit opposite each other on the colour wheel and make each other stand out.
+- The orange is easy to read on the dark navy background (well above the 4.5:1 contrast rule).
+- Not changed yet: the link preview picture (`img/share-card.jpg`) still shows the old pink, because it is a saved picture rather than live page colours.
+
 ## 2026-12-09 (sandbox) — Saucer Beams Come Alive on the Alien Attack Card
 
 - The light beams under the three flying saucers on the Alien Attack card now move the way they do on the game's own title screen. Each beam sways gently under its saucer, flickers brighter and dimmer, sends glowing rings sliding down toward the ground and lifts small sparks back up, and a soft glow pulses at the bottom of each saucer.
