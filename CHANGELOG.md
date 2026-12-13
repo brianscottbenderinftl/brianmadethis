@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — NCSS Board Election Announcement
+
+- A new section right under the opening of the home page announces that Brian is on the ballot for the Secondary Classroom Teacher seat on the National Council for the Social Studies (NCSS) Board of Directors, with a short note on why he is running.
+- A "How to Vote" box beside it says who can vote (members in good standing as of October 15, 2026), that the voting login came by email from NCSS on December 7, that voting closes January 15, 2027, at 11:59 p.m. Eastern, and to look for Brian Bender (Florida) under Secondary Classroom Teacher.
+- No voting link or login details are on the page; members use the email NCSS sent them.
+- Once the election is over, this section can come down.
+
 ## 2026-12-10 (sandbox) — About Section Shortened
 
 - The last paragraph of the About section now mentions only the Education Advisory Committee: "Outside the classroom, I serve on my city’s Education Advisory Committee. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next."
