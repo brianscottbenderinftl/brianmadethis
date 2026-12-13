@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Icons on the Share Buttons
+
+- Each Share This button now has a small icon beside its name: the LinkedIn "in" square in LinkedIn blue, the Facebook "f" circle in Facebook blue, an envelope in the site's cyan for Email, and the Instagram camera outline in Instagram's sunset colours.
+- The icons are drawn right in the page (no outside icon service), and screen readers skip them and read only the button names.
+
 ## 2026-12-13 (sandbox) — Share Page Moved to /vote/
 
 - The LinkedIn and Facebook buttons failed on the preview (a 404 on Facebook, a blank share on LinkedIn). Nothing in the buttons was broken: they point to the share page on the live site, and that page isn't on the live site yet. LinkedIn and Facebook can't read the private preview, so these two buttons can only work once the site is published.
