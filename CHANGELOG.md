@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Fort Lauderdale Back in the NCSS Share Text
+
+- Brian said it's fine to mention Fort Lauderdale, so the NCSS share email, the Instagram caption and the /vote/ share page description say "an 8th grade U.S. History teacher in Fort Lauderdale" again.
+
 ## 2026-12-13 (sandbox) — Board Role Linked to Latest Minutes
 
 - The "Vice Chair, City Education Advisory Board" item in Highlights now links to the board's newest approved minutes (October 15, 2026) on the city's official website, which list Brian as Vice Chair and present. A short note says the link opens a PDF.
