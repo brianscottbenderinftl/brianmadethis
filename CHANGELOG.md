@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Email Button in Get in Touch
+
+- Added an "Email Brian" button to Get in Touch, using the Gmail address Brian chose. It opens a new email to him. LinkedIn and Buy Me a Coffee stay beside it.
+
 ## 2026-12-13 (sandbox) — Top Line About Brian and Speaking Moved Up
 
 - The line under "Brian Made This." now says who Brian is: an eighth-grade U.S. history teacher in South Florida who is running for the NCSS Board of Directors, and that the page holds his free resources, talks, fellowships and leadership work.
