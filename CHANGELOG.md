@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Share Page Moved to /vote/
+
+- The LinkedIn and Facebook buttons failed on the preview (a 404 on Facebook, a blank share on LinkedIn). Nothing in the buttons was broken: they point to the share page on the live site, and that page isn't on the live site yet. LinkedIn and Facebook can't read the private preview, so these two buttons can only work once the site is published.
+- The share page now lives at brianmadethis.com/vote/ instead of /ncss/. LinkedIn and Facebook remember a page they couldn't find for a while, so a fresh address makes sure the election card shows the first time someone shares it after publishing. It's also an easier address to type.
+- The entry below about share buttons still describes how they work; read /vote/ wherever it says /ncss/.
+
 ## 2026-12-13 (sandbox) — Share Buttons for the NCSS Announcement
 
 - Under "please pass this along" in the How to Vote box, four Share This buttons now let visitors spread the word:
