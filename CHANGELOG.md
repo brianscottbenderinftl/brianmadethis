@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Countdown Clock on the NCSS Announcement
+
+- The NCSS announcement now has a live countdown across its top showing the days, hours, minutes and seconds left until voting closes on January 15, 2027, at 11:59 p.m. Eastern. The clock counts in Eastern time, so it is right for visitors in any time zone.
+- The announcement box now has a glowing orange border, and a small pulsing orange dot sits beside "Voting Open Now", so the section stands out more.
+- Screen readers skip the ticking numbers and read the closing date instead. People who ask their device for less motion see the dot without the pulse. If a browser has scripts turned off, the closing date still shows.
+- When voting closes, the clock goes away and the line reads "Voting has closed."
+
 ## 2026-12-13 (sandbox) — NCSS Board Election Announcement
 
 - A new section right under the opening of the home page announces that Brian is on the ballot for the Secondary Classroom Teacher seat on the National Council for the Social Studies (NCSS) Board of Directors, with a short note on why he is running.

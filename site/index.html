@@ -129,6 +129,17 @@
  .announce .eyebrow{margin-bottom:12px}
  .announce h2{margin-bottom:16px}
  .announce .why{color:var(--muted)}
+ .announce{border:2px solid var(--red);box-shadow:0 0 0 1px rgba(255,107,26,.25),0 0 42px rgba(255,107,26,.22)}
+ .live-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px;animation:livePulse 1.6s ease-in-out infinite}
+ @keyframes livePulse{0%,100%{box-shadow:0 0 0 0 rgba(255,107,26,.7)}50%{box-shadow:0 0 0 7px rgba(255,107,26,0)}}
+ .countdown{grid-column:1/-1;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px clamp(14px,3vw,28px);text-align:center}
+ .countdown .cd-label{font-family:'Source Sans 3',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--teal);margin:0 0 12px}
+ .cd-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,2vw,16px);max-width:620px;margin:0 auto}
+ .cd-tile{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:8px;padding:12px 4px 10px}
+ .cd-num{display:block;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:clamp(30px,8vw,56px);line-height:1;color:var(--ink);font-variant-numeric:tabular-nums;text-shadow:0 0 18px rgba(0,255,204,.35)}
+ .cd-unit{display:block;margin-top:6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+ .countdown .cd-when{margin:12px 0 0;font-size:16px;color:var(--muted)}
+ .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
  .vote{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:8px;padding:22px 24px}
  .vote h3{font-size:22px;margin-bottom:10px}
  .vote ul{margin:0 0 14px;padding-left:20px}
@@ -172,8 +183,20 @@
  <section id="ncss" class="news" aria-labelledby="ncss-h">
   <div class="wrap">
    <div class="announce">
+    <div class="countdown" id="ncss-countdown">
+     <div class="cd-live" hidden aria-hidden="true">
+      <p class="cd-label">Time Left to Vote</p>
+      <div class="cd-tiles">
+       <div class="cd-tile"><span class="cd-num" data-unit="d">00</span><span class="cd-unit">Days</span></div>
+       <div class="cd-tile"><span class="cd-num" data-unit="h">00</span><span class="cd-unit">Hours</span></div>
+       <div class="cd-tile"><span class="cd-num" data-unit="m">00</span><span class="cd-unit">Minutes</span></div>
+       <div class="cd-tile"><span class="cd-num" data-unit="s">00</span><span class="cd-unit">Seconds</span></div>
+      </div>
+     </div>
+     <p class="cd-when">Voting closes January 15, 2027, at 11:59 p.m. Eastern.</p>
+    </div>
     <div>
-     <p class="eyebrow">NCSS Board Election · Voting Open Now</p>
+     <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span>NCSS Board Election · Voting Open Now</p>
      <h2 id="ncss-h">I’m Running for the NCSS Board</h2>
      <p>I’m on the ballot for the Secondary Classroom Teacher seat on the National Council for the Social Studies (NCSS) Board of Directors. I want to bring a practicing classroom teacher’s perspective to our national organization.</p>
      <p class="why">Social studies education is facing teacher burnout, declining civic trust, and polarization fueled by rapid technological change, from misinformation to AI and deepfakes. I believe the answer is to trust educators as professionals, keep instruction centered on inquiry, discourse and diverse viewpoints, support teachers with high-quality professional development, and bring communities in as partners.</p>
@@ -318,5 +341,24 @@
   <span>© 2026 Brian Bender, M.Ed., Ed.S.</span>
  </footer>
 </div>
+<script>
+(function(){
+ /* Counts down to January 15, 2027, 11:59 p.m. Eastern (EST, UTC-5). */
+ var box=document.getElementById('ncss-countdown'); if(!box) return;
+ var live=box.querySelector('.cd-live'), when=box.querySelector('.cd-when');
+ var end=Date.UTC(2027,0,16,4,59,0);
+ var el={}; ['d','h','m','s'].forEach(function(u){el[u]=box.querySelector('[data-unit="'+u+'"]');});
+ function pad(n){return n<10?'0'+n:''+n;}
+ function tick(){
+  var left=Math.floor((end-Date.now())/1000);
+  if(left<=0){live.hidden=true;when.textContent='Voting has closed.';clearInterval(timer);return;}
+  el.d.textContent=Math.floor(left/86400);
+  el.h.textContent=pad(Math.floor(left%86400/3600));
+  el.m.textContent=pad(Math.floor(left%3600/60));
+  el.s.textContent=pad(left%60);
+ }
+ live.hidden=false; var timer=setInterval(tick,1000); tick();
+})();
+</script>
 </body>
 </html>
