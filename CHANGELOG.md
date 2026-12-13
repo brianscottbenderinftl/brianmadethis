@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Share Buttons for the NCSS Announcement
+
+- Under "please pass this along" in the How to Vote box, four Share This buttons now let visitors spread the word:
+  - **LinkedIn** and **Facebook** open that site's own share window with a link to a new page, brianmadethis.com/ncss/, which shows a designed preview card: "I’m Running for the NCSS Board", Brian's name and title, the Washington Monument photo, and "Vote by January 15, 2027".
+  - **Email** opens the visitor's email app with a ready-made subject and message about the election, the voting dates, and the link.
+  - **Instagram** has no web share link, so on a phone the button opens the phone's share sheet with a square post image ready for Instagram; on a computer it downloads that image. Either way it copies a ready-to-paste caption.
+- The new /ncss/ page exists so shared links show the election card instead of the usual site card; anyone who opens it lands on the announcement on the home page.
+- Two new pictures: `img/ncss-share.jpg` (the 1200×630 link preview card) and `img/ncss-instagram.jpg` (the 1080×1350 Instagram post).
+- Link previews on LinkedIn and Facebook only work once this is on the live site, because those sites can't see the private preview.
+
 ## 2026-12-13 (sandbox) — Countdown Clock on the NCSS Announcement
 
 - The NCSS announcement now has a live countdown across its top showing the days, hours, minutes and seconds left until voting closes on January 15, 2027, at 11:59 p.m. Eastern. The clock counts in Eastern time, so it is right for visitors in any time zone.
