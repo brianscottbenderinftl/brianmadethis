@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Presenting Video in Highlights
+
+- Added a "Watch Me Present: History Is Iterative" box under the Highlights boxes. Brian's one-minute presenting clip plays right on the page, with no outside video service, so visitors stay on the site.
+- The video was converted from Brian's .mov file to a web-friendly MP4 (about 4.4 MB) and lives in `site/media/`. A still from the clip shows before it plays, and the captions are part of the video itself.
+
 ## 2026-12-13 (sandbox) — Fort Lauderdale Back in the NCSS Share Text
 
 - Brian said it's fine to mention Fort Lauderdale, so the NCSS share email, the Instagram caption and the /vote/ share page description say "an 8th grade U.S. History teacher in Fort Lauderdale" again.
