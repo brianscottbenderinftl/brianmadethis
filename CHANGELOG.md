@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Project EDGE Video Link Removed
+
+- Took the "Watch My Reflection Video" link off the Project EDGE item, at Brian's request. The History Is Iterative video with the Sketch It slides stays.
+
 ## 2026-12-13 (sandbox) — Sketch It, Don't Etch It Slide Reader With the Video
 
 - The presenting video box is now a larger "Sketch It, Don't Etch It" feature under the Highlights boxes, for the lesson Brian presented at the National Council for History Education National Conference in Montgomery, Alabama, in March 2026.
