@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Sketch It, Don't Etch It Slide Reader With the Video
+
+- The presenting video box is now a larger "Sketch It, Don't Etch It" feature under the Highlights boxes, for the lesson Brian presented at the National Council for History Education National Conference in Montgomery, Alabama, in March 2026.
+- A slide reader shows all 12 slides right on the page, so nobody has to download a PDF. Visitors move with the arrow buttons, the keyboard arrow keys, a swipe on phones, or the row of small slide pictures, and can switch to full screen. The slide number and title show under each slide, and each slide carries its text for screen readers.
+- The "History Is Iterative" video sits beside the slides, described as a one-minute moment from this lesson as presented in Montgomery.
+- The Montgomery talk in Writing and Speaking now links down to the slides and video.
+- The slides are pictures made from Brian's PDF (about 2.4 MB in all) and live in `site/media/sketch-it/`. No outside service is used. The last slide shows Brian's Gmail address, as in his PDF.
+
 ## 2026-12-13 (sandbox) — Presenting Video in Highlights
 
 - Added a "Watch Me Present: History Is Iterative" box under the Highlights boxes. Brian's one-minute presenting clip plays right on the page, with no outside video service, so visitors stay on the site.
