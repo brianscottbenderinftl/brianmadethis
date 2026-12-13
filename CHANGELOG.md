@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Top Line About Brian and Speaking Moved Up
+
+- The line under "Brian Made This." now says who Brian is: an eighth-grade U.S. history teacher in South Florida who is running for the NCSS Board of Directors, and that the page holds his free resources, talks, fellowships and leadership work.
+- The Sketch It, Don't Etch It slides and video now open the Highlights section instead of sitting at the bottom of it, and a new Speaking link in the top menu jumps straight to them.
+- The Montgomery talk in Writing and Speaking now says the slides and video are above.
+
 ## 2026-12-13 (sandbox) — Slide Reader Fits Phones
 
 - On phones and narrow windows, the row of small slide pictures was stretching the Sketch It slide reader wider than the screen, so the whole page scrolled sideways. The reader now stays the width of the screen, and only the row of small pictures scrolls.
