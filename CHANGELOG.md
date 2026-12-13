@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Institute Links, Project EDGE Move and Transcripts Line
+
+- Moved Project EDGE from Leadership into Fellowships and Institutes, using the program's official name from NCHE's site ("Engaging Dialogue through Global Encounters").
+- Linked each institute to its official page: the Adams Presidential Center education page, FIU's First Principles in Practice page, Colonial Williamsburg's Teacher Institute page and NCHE's Project EDGE page.
+- Added a "Watch My Reflection Video" link on Project EDGE, pointing to Brian's own EDGE reflection video in Google Drive (already viewable by link).
+- Added "Official Transcripts: available on request through LinkedIn" under Credentials and Degrees. The transcripts themselves are not posted, because they carry a student ID, date of birth and full grades.
+
 ## 2026-12-13 (sandbox) — Highlights Section and About Updates
 
 - A new Highlights section sits between About and Contact, with a Highlights link in the top menu. It has four boxes: Writing and Speaking (the Sun Sentinel op-ed, linked to the paper's page, and the "Sketch It, Don't Etch It" talks at the NCHE national conference and the district social studies conference), Fellowships and Institutes (John Adams Presidential Center Teacher Institute, First Principles in Practice at FIU, Colonial Williamsburg's Wilson Teacher Institute), Leadership (vice chair of the city Education Advisory Board, HERO, Project EDGE) and Credentials and Degrees (Lou Frey Institute certifications, the district micro-credential and three degrees with years).
