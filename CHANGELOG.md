@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Board Role Linked to Latest Minutes
+
+- The "Vice Chair, City Education Advisory Board" item in Highlights now links to the board's newest approved minutes (October 15, 2026) on the city's official website, which list Brian as Vice Chair and present. A short note says the link opens a PDF.
+- The link's web address carries the city's name, so the city can now be found from the site, though its name still isn't written on the page.
+
 ## 2026-12-13 (sandbox) — City Name Taken Out of the NCSS Share Text
 
 - To match Brian's earlier choice to keep the city's name off the site, "Fort Lauderdale" is gone from the NCSS share email, the Instagram caption and the description on the /vote/ share page. Each now just says "an 8th grade U.S. History teacher".
