@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Highlights Section and About Updates
+
+- A new Highlights section sits between About and Contact, with a Highlights link in the top menu. It has four boxes: Writing and Speaking (the Sun Sentinel op-ed, linked to the paper's page, and the "Sketch It, Don't Etch It" talks at the NCHE national conference and the district social studies conference), Fellowships and Institutes (John Adams Presidential Center Teacher Institute, First Principles in Practice at FIU, Colonial Williamsburg's Wilson Teacher Institute), Leadership (vice chair of the city Education Advisory Board, HERO, Project EDGE) and Credentials and Degrees (Lou Frey Institute certifications, the district micro-credential and three degrees with years).
+- The About section now says Brian is vice chair of his city's Education Advisory Board (it said he served on the Education Advisory Committee), adds his Ed.S. in Leadership, and says his Ed.D. is at the dissertation stage. A new "Serves As" line sits in the fact block beside the heading.
+- The city's name and the school's name still appear nowhere on the site. Every fact comes from Brian's resume and email.
+
 ## 2026-12-13 (sandbox) — Icons on the Share Buttons
 
 - Each Share This button now has a small icon beside its name: the LinkedIn "in" square in LinkedIn blue, the Facebook "f" circle in Facebook blue, an envelope in the site's cyan for Email, and the Instagram camera outline in Instagram's sunset colours.

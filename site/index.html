@@ -154,6 +154,17 @@
  .vote ul{margin:0 0 14px;padding-left:20px}
  .vote li{margin:0 0 8px;font-size:17px}
  .vote p{font-size:17px;color:var(--muted);margin:0}
+ /* Highlights: talks, writing, fellowships, leadership and credentials. */
+ .hl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ @media (max-width:760px){.hl-grid{grid-template-columns:1fr}}
+ .hl{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:8px;padding:24px 26px 18px}
+ .hl h3{font-size:24px;margin:0 0 14px}
+ .hl ul{list-style:none;margin:0;padding:0}
+ .hl li{padding:12px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.5}
+ .hl li:first-child{border-top:0;padding-top:0}
+ .hl strong{display:block;color:var(--ink);font-weight:600}
+ .hl .meta{display:block;color:var(--muted);font-size:16px}
+ .hl .when{color:var(--red);font-weight:600}
  footer{padding:34px 0 44px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
  footer a{color:var(--muted)}
 </style>
@@ -166,6 +177,7 @@
   <nav class="top-nav" aria-label="Sections">
    <a href="#work">Projects</a>
    <a href="#about">About</a>
+   <a href="#highlights">Highlights</a>
    <a href="#contact">Contact</a>
   </nav>
  </header>
@@ -322,7 +334,11 @@
      </div>
      <div>
       <dt>Studying</dt>
-      <dd>Ed.D. in Leadership, American College of Education</dd>
+      <dd>Ed.D. in Leadership, American College of Education (dissertation stage)</dd>
+     </div>
+     <div>
+      <dt>Serves As</dt>
+      <dd>Vice Chair of his city’s Education Advisory Board</dd>
      </div>
      <div>
       <dt>Based in</dt>
@@ -331,10 +347,54 @@
     </dl>
    </div>
    <div>
-    <p>I’m Brian Bender, an eighth-grade U.S. history teacher in South Florida. I started my career in education as a classroom assistant, earned my bachelor’s degree in Exceptional Student Education at Broward College, and went on to earn a master’s in Special Education at the American College of Education, where I’m now pursuing an Ed.D. in Leadership. Teaching students with a wide range of learning needs shaped how I build things. I spend a lot of time thinking about what a student sees when they first open one of my sites, and whether they can figure out where to go from there.</p>
+    <p>I’m Brian Bender, an eighth-grade U.S. history teacher in South Florida. I started my career in education as a classroom assistant, earned my bachelor’s degree in Exceptional Student Education at Broward College, and went on to earn a master’s in Special Education and an Ed.S. in Leadership at the American College of Education, where I’m now in the dissertation stage of an Ed.D. in Leadership. Teaching students with a wide range of learning needs shaped how I build things. I spend a lot of time thinking about what a student sees when they first open one of my sites, and whether they can figure out where to go from there.</p>
     <p>A lot of my projects begin with a question I want to put to my students. One of my favorites is “Can a government be run from a tavern?” That became <a href="https://thelongfuse.net/theraleighletters/">The Raleigh Letters</a>, part of my Revolutionary-era teaching site, <a href="https://thelongfuse.net">The Long Fuse</a>. Students investigate what happened when Virginia’s royal governor dissolved the House of Burgesses and its members walked over to the Raleigh Tavern. Could they still speak for the people who elected them? You can get a pretty good argument going in a room full of eighth graders with that one.</p>
     <p>I like having a hand in the whole project, from writing the history and designing the pages to figuring out why a link that worked five minutes ago suddenly goes nowhere.</p>
-    <p>Outside the classroom, I serve on my city’s Education Advisory Committee. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next.</p>
+    <p>Outside the classroom, I serve as vice chair of my city’s Education Advisory Board. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="highlights" aria-labelledby="hl-h">
+  <div class="wrap">
+   <p class="eyebrow">Beyond the Projects</p>
+   <h2 id="hl-h">Highlights</h2>
+   <p class="sec-lede">Talks, writing, fellowships and leadership roles from the last few years.</p>
+   <div class="hl-grid">
+    <div class="hl">
+     <h3>Writing and Speaking</h3>
+     <ul>
+      <li><strong><a href="https://www.sun-sentinel.com/2026/02/26/broward-schools-risk-losing-teachers-they-cannot-afford-to-lose-opinion/" target="_blank" rel="noopener">“Broward Schools Risk Losing Teachers They Cannot Afford to Lose”</a></strong><span class="meta">Op-ed, South Florida Sun Sentinel · <span class="when">February 2026</span></span></li>
+      <li><strong>“Sketch It, Don’t Etch It: Teaching Diaspora Through Maritime Technology and Primary Sources”</strong><span class="meta">Presenter, National Council for History Education National Conference, Montgomery, Alabama · <span class="when">March 2026</span></span></li>
+      <li><strong>“Sketch It, Don’t Etch It” for district colleagues</strong><span class="meta">Presenter, my school district’s Social Studies Conference · <span class="when">2026</span></span></li>
+     </ul>
+    </div>
+    <div class="hl">
+     <h3>Fellowships and Institutes</h3>
+     <ul>
+      <li><strong>John Adams Presidential Center Teacher Institute</strong><span class="meta">Inaugural cohort fellow, with seminars at Adams National Historical Park and Boston-area museums · <span class="when">July 2026</span></span></li>
+      <li><strong>First Principles in Practice</strong><span class="meta">Civic fellow, Adam Smith Center for Economic Freedom, Florida International University · <span class="when">2026–2027</span></span></li>
+      <li><strong>Bob and Marion Wilson Teacher Institute, Colonial Williamsburg</strong><span class="meta">Completed twice, studying the Revolutionary era with historians and character interpreters</span></li>
+     </ul>
+    </div>
+    <div class="hl">
+     <h3>Leadership</h3>
+     <ul>
+      <li><strong>Vice Chair, City Education Advisory Board</strong><span class="meta">Advising city leaders on education priorities · <span class="when">2026–Present</span></span></li>
+      <li><strong>HERO: History Education for Revolutionary Origins</strong><span class="meta">Cohort member and peer trainer, leading professional learning for other teachers · <span class="when">2025–Present</span></span></li>
+      <li><strong>Project EDGE: Engaging Dialogues through Global Encounters</strong><span class="meta">Three-year program with the National Council for History Education · <span class="when">2023–2026</span></span></li>
+     </ul>
+    </div>
+    <div class="hl">
+     <h3>Credentials and Degrees</h3>
+     <ul>
+      <li><strong>Silver Certified Educator, Simulations of Democratic Processes</strong><span class="meta">University of Central Florida, Lou Frey Institute · <span class="when">April 2026</span> (Bronze, February 2026)</span></li>
+      <li><strong>Professional Learning Facilitator Micro-Credential</strong><span class="meta">My school district · <span class="when">April 2026</span></span></li>
+      <li><strong>Ed.S. in Leadership</strong><span class="meta">American College of Education · <span class="when">2026</span></span></li>
+      <li><strong>M.Ed. in Special Education</strong><span class="meta">American College of Education · <span class="when">2022</span></span></li>
+      <li><strong>B.S.Ed. in Exceptional Student Education, Cum Laude</strong><span class="meta">Broward College · <span class="when">2021</span></span></li>
+     </ul>
+    </div>
    </div>
   </div>
  </section>
