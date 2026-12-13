@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — City Name Taken Out of the NCSS Share Text
+
+- To match Brian's earlier choice to keep the city's name off the site, "Fort Lauderdale" is gone from the NCSS share email, the Instagram caption and the description on the /vote/ share page. Each now just says "an 8th grade U.S. History teacher".
+- "Brian Bender (Florida)" stays, because that is how the NCSS ballot lists him.
+
 ## 2026-12-13 (sandbox) — Institute Links, Project EDGE Move and Transcripts Line
 
 - Moved Project EDGE from Leadership into Fellowships and Institutes, using the program's official name from NCHE's site ("Engaging Dialogue through Global Encounters").
