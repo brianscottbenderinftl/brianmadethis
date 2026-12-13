@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-13 (sandbox) — Slide Reader Fits Phones
+
+- On phones and narrow windows, the row of small slide pictures was stretching the Sketch It slide reader wider than the screen, so the whole page scrolled sideways. The reader now stays the width of the screen, and only the row of small pictures scrolls.
+
 ## 2026-12-13 (sandbox) — Project EDGE Video Link Removed
 
 - Took the "Watch My Reflection Video" link off the Project EDGE item, at Brian's request. The History Is Iterative video with the Sketch It slides stays.
