@@ -122,6 +122,17 @@
  .contact .btn.solid:hover{background:var(--red);color:var(--on-accent)}
  .contact .btn.line{border-color:var(--red);color:var(--red)}
  .contact a:focus-visible{outline-color:var(--gold)}
+ .contact-text{flex:1 1 260px}
+ .mail-art{display:block;width:220px;max-width:100%;height:auto;flex:none}
+ .mail-art .drop{animation:mailfall 4.2s linear infinite;opacity:0}
+ .mail-art .d1{animation-delay:0s}.mail-art .d2{animation-delay:.6s}.mail-art .d3{animation-delay:2.3s}
+ .mail-art .d4{animation-delay:1.5s}.mail-art .d5{animation-delay:3.1s}.mail-art .d6{animation-delay:.9s}
+ .mail-art .d7{animation-delay:2.7s}.mail-art .d8{animation-delay:1.9s}
+ .mail-art .d6,.mail-art .d7,.mail-art .d8{animation-name:mailcatch}
+ @keyframes mailfall{0%{transform:translateY(-20px) rotate(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateY(250px) rotate(24deg);opacity:0}}
+ @keyframes mailcatch{0%{transform:translateY(-20px);opacity:0}10%{opacity:1}70%{opacity:1}100%{transform:translateY(92px);opacity:0}}
+ @media (prefers-reduced-motion:reduce){.mail-art .drop{animation:none;opacity:1}.mail-art .d1{transform:translateY(40px)}.mail-art .d2{transform:translateY(70px)}.mail-art .d3{transform:translateY(150px)}.mail-art .d4{transform:translateY(170px)}.mail-art .d5{transform:translateY(20px)}.mail-art .d6{transform:translateY(30px)}.mail-art .d7{transform:translateY(16px)}.mail-art .d8{transform:translateY(-100px)}}
+ @media (max-width:640px){.mail-art{width:180px}}
  /* NCSS board election announcement, between the hero and Projects. */
  section.news{padding:56px 0 0}
  .announce{background:var(--deep);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:36px clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr);gap:clamp(24px,4vw,48px);align-items:start}
@@ -498,7 +509,84 @@
  <section id="contact" aria-labelledby="contact-h">
   <div class="wrap">
    <div class="contact">
-    <div>
+    <svg class="mail-art" viewBox="0 0 280 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="mailArtTitle">
+     <title id="mailArtTitle">A cheerful pelican perched on a dock post, catching falling letters in its open beak pouch.</title>
+     <defs>
+      <g id="envl">
+       <rect x="-14" y="-10" width="28" height="20" rx="3" fill="#f7f5ee" stroke="#0c0c1d" stroke-width="2.2"/>
+       <path d="M-12 -8 L0 2 L12 -8" fill="none" stroke="#0c0c1d" stroke-width="2.2" stroke-linejoin="round"/>
+      </g>
+      <g id="envt">
+       <rect x="-14" y="-10" width="28" height="20" rx="3" fill="#00ffcc" stroke="#0c0c1d" stroke-width="2.2"/>
+       <path d="M-12 -8 L0 2 L12 -8" fill="none" stroke="#0c0c1d" stroke-width="2.2" stroke-linejoin="round"/>
+      </g>
+      <g id="envo">
+       <rect x="-14" y="-10" width="28" height="20" rx="3" fill="#ff6b1a" stroke="#0c0c1d" stroke-width="2.2"/>
+       <path d="M-12 -8 L0 2 L12 -8" fill="none" stroke="#0c0c1d" stroke-width="2.2" stroke-linejoin="round"/>
+      </g>
+     </defs>
+    
+     <!-- water -->
+     <path d="M0 214 Q20 206 40 214 T80 214 T120 214 T160 214 T200 214 T240 214 T280 214 V240 H0Z" fill="#1e1e3f"/>
+     <path d="M10 226 q10 -5 20 0 M200 230 q10 -5 20 0 M235 222 q8 -4 16 0" fill="none" stroke="#2e2e5e" stroke-width="2.5" stroke-linecap="round"/>
+    
+     <!-- falling mail (behind the bird) -->
+     <g class="fall">
+      <g class="drop d1"><use href="#envl" transform="translate(40 0) rotate(-14)"/></g>
+      <g class="drop d2"><use href="#envt" transform="translate(232 0) rotate(12)"/></g>
+      <g class="drop d3"><use href="#envl" transform="translate(255 0) rotate(-8)"/></g>
+      <g class="drop d4"><use href="#envo" transform="translate(18 0) rotate(10)"/></g>
+      <g class="drop d5"><use href="#envl" transform="translate(205 0) rotate(-18)"/></g>
+     </g>
+    
+     <!-- dock post -->
+     <rect x="150" y="196" width="34" height="50" rx="4" fill="#8a5a3c" stroke="#0c0c1d" stroke-width="3"/>
+     <ellipse cx="167" cy="196" rx="17" ry="5" fill="#a8734f" stroke="#0c0c1d" stroke-width="3"/>
+     <path d="M152 214 H182 M152 228 H182" stroke="#0c0c1d" stroke-width="2.5"/>
+    
+     <!-- feet -->
+     <path d="M158 194 l-6 6 M160 194 v7 M162 194 l6 6 M174 194 l-6 6 M176 194 v7 M178 194 l6 6" stroke="#ff6b1a" stroke-width="4" stroke-linecap="round"/>
+    
+     <!-- tail -->
+     <path d="M205 168 L236 178 L206 186 Z" fill="#d9d6cc" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <!-- body -->
+     <ellipse cx="172" cy="166" rx="40" ry="30" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="3"/>
+     <!-- wing -->
+     <path d="M150 156 Q178 138 212 160 Q196 186 160 180 Q146 172 150 156Z" fill="#d9d6cc" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <path d="M168 166 q12 4 26 0 M172 174 q10 3 20 0" fill="none" stroke="#0c0c1d" stroke-width="2" stroke-linecap="round"/>
+    
+     <!-- neck -->
+     <path d="M150 150 Q132 130 140 104" fill="none" stroke="#0c0c1d" stroke-width="23" stroke-linecap="round"/>
+     <path d="M150 150 Q132 130 140 104" fill="none" stroke="#f3f1ea" stroke-width="17" stroke-linecap="round"/>
+    
+     <!-- pouch (lower beak), a bowl that catches the mail -->
+     <path d="M134 98 Q118 150 76 132 Q52 120 48 86 L58 88 Q92 104 134 92 Z" fill="#ffb27a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <!-- mail already caught, sticking out of the pouch -->
+     <use href="#envl" transform="translate(92 96) rotate(-20)"/>
+     <use href="#envt" transform="translate(112 94) rotate(14)"/>
+     <use href="#envo" transform="translate(74 98) rotate(8)"/>
+     <!-- falling mail (drops into the pouch) -->
+     <g class="fall">
+      <g class="drop d6"><use href="#envt" transform="translate(70 0) rotate(16)"/></g>
+      <g class="drop d7"><use href="#envl" transform="translate(110 0) rotate(-10)"/></g>
+      <g class="drop d8"><use href="#envo" transform="translate(90 0) rotate(-22)"/></g>
+     </g>
+     <!-- pouch front, drawn over the letters -->
+     <path d="M48 86 Q62 118 96 116 Q122 114 134 98 Q118 150 76 132 Q52 120 48 86 Z" fill="#ffb27a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <path d="M70 124 q14 6 30 2" fill="none" stroke="#0c0c1d" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+     <!-- head -->
+     <circle cx="146" cy="88" r="21" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="3"/>
+     <!-- upper beak, lifted open -->
+     <path d="M130 80 Q96 58 40 54 Q42 62 52 66 Q96 76 132 92 Z" fill="#ff6b1a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <path d="M40 54 q-3 6 4 10" fill="none" stroke="#0c0c1d" stroke-width="3" stroke-linecap="round"/>
+     <!-- happy eye and cheek -->
+     <path d="M144 82 q6 -6 12 0" fill="none" stroke="#0c0c1d" stroke-width="3" stroke-linecap="round"/>
+     <circle cx="156" cy="94" r="4" fill="#ff6b1a" opacity=".45"/>
+     <!-- little crest -->
+     <path d="M150 68 q4 -10 12 -8 q-6 2 -6 10" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="2.5" stroke-linejoin="round"/>
+    
+    </svg>
+    <div class="contact-text">
      <h2 id="contact-h">Get in Touch</h2>
      <p>Questions, ideas or feedback on any of these resources are always welcome.</p>
     </div>

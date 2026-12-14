@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Pelican Mail Graphic Added to Get in Touch
+
+- The Get in Touch box now opens with an original drawing: a smiling South Florida pelican on a dock post, catching falling letters in its beak pouch. The letters drift down in a gentle loop, in the site's teal, orange and white.
+- The idea of mail raining down came from an ad Brian liked, but the character and drawing are new. The ad's mascot was not copied.
+- Visitors who turn off motion in their device settings see the letters standing still. The drawing has a short written description for screen readers.
+- On phones the drawing sits above the heading and is a little smaller.
+
 ## 2026-12-14 (sandbox) — Delmay and Wasserman Schultz Photo Moved Under "Based in South Florida"
 
 - The photo with Rep. Todd Delmay and Rep. Debbie Wasserman Schultz moved from the end of the About section to the left column, right under "Based in South Florida." The caption now sits under the photo instead of beside it.
