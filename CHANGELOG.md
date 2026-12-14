@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Photo with Rep. Todd Delmay and Rep. Debbie Wasserman Schultz Added
+
+- The About section now ends with a small photo of Brian with Florida State Representative Todd Delmay and U.S. Representative Debbie Wasserman Schultz, captioned with both names, right after the paragraph about his work outside the classroom.
+- It uses the same small layout as the Sorensen photo (caption beside the photo on computers, under it on phones), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Sorensen Photo Made Smaller
 
 - The photo with Commissioner Ben Sorensen in the Leadership card is now a smaller square (200 pixels wide) with its caption beside it, so it no longer makes the page so long. On narrow phone screens the caption sits under the smaller photo.
