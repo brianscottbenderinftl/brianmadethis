@@ -133,6 +133,26 @@
  @keyframes mailcatch{0%{transform:translateY(-20px);opacity:0}10%{opacity:1}70%{opacity:1}100%{transform:translateY(92px);opacity:0}}
  @media (prefers-reduced-motion:reduce){.mail-art .drop{animation:none;opacity:1}.mail-art .d1{transform:translateY(40px)}.mail-art .d2{transform:translateY(70px)}.mail-art .d3{transform:translateY(150px)}.mail-art .d4{transform:translateY(170px)}.mail-art .d5{transform:translateY(20px)}.mail-art .d6{transform:translateY(30px)}.mail-art .d7{transform:translateY(16px)}.mail-art .d8{transform:translateY(-100px)}}
  @media (max-width:640px){.mail-art{width:180px}}
+/* the pelican moves too: sway, head bob and pouch jiggle as each letter lands, beak snaps, wing flaps, tail wags, water rolls */
+.mail-art .pel,.mail-art .phead,.mail-art .pouch,.mail-art .ubeak,.mail-art .wing,.mail-art .tail,.mail-art .crest,.mail-art .waves{transform-box:view-box}
+.mail-art .pel{transform-origin:167px 196px;animation:pel-sway 4.2s ease-in-out infinite}
+.mail-art .phead{transform-origin:146px 110px;animation:pel-gulp 4.2s ease-in-out infinite}
+.mail-art .pouch{transform-origin:110px 92px;animation:pel-jiggle 4.2s ease-out infinite}
+.mail-art .ubeak{transform-origin:132px 86px;animation:pel-snap 4.2s ease-in-out infinite}
+.mail-art .wing{transform-origin:156px 160px;animation:pel-flap 6.3s ease-in-out infinite}
+.mail-art .tail{transform-origin:206px 177px;animation:pel-wag 1.4s ease-in-out infinite alternate}
+.mail-art .crest{transform-origin:154px 70px;animation:pel-wag 1.05s ease-in-out infinite alternate}
+.mail-art .waves{animation:pel-waves 3s linear infinite}
+.mail-art .ripples{animation:pel-ripple 2.4s ease-in-out infinite alternate}
+.mail-art:hover .wing{animation-duration:1.4s}
+@keyframes pel-sway{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.6deg) translateY(-2px)}}
+@keyframes pel-gulp{0%,11%,21%,35%,45%,54%,64%,100%{transform:none}16%,40%,59%{transform:translateY(4px) rotate(-3deg)}}
+@keyframes pel-jiggle{0%,13%,37%,56%,100%{transform:none}16%,40%,59%{transform:scaleY(1.1)}19%,43%,62%{transform:scaleY(.96)}22%,46%,65%{transform:scaleY(1.02)}}
+@keyframes pel-snap{0%,5%,20%,29%,44%,48%,63%,100%{transform:none}10%,34%,53%{transform:rotate(7deg)}16%,40%,59%{transform:rotate(-4deg)}}
+@keyframes pel-flap{0%,60%,100%{transform:none}66%,78%{transform:rotate(-22deg)}72%,84%{transform:rotate(4deg)}}
+@keyframes pel-wag{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@keyframes pel-waves{from{transform:translateX(0)}to{transform:translateX(40px)}}
+@keyframes pel-ripple{from{opacity:.4}to{opacity:1}}
  /* NCSS board election announcement, between the hero and Projects. */
  section.news{padding:56px 0 0}
  .announce{background:var(--deep);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:36px clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.95fr);gap:clamp(24px,4vw,48px);align-items:start}
@@ -527,8 +547,8 @@
      </defs>
     
      <!-- water -->
-     <path d="M0 214 Q20 206 40 214 T80 214 T120 214 T160 214 T200 214 T240 214 T280 214 V240 H0Z" fill="#1e1e3f"/>
-     <path d="M10 226 q10 -5 20 0 M200 230 q10 -5 20 0 M235 222 q8 -4 16 0" fill="none" stroke="#2e2e5e" stroke-width="2.5" stroke-linecap="round"/>
+     <path class="waves" d="M-40 214 Q-20 206 0 214 T40 214 T80 214 T120 214 T160 214 T200 214 T240 214 T280 214 V240 H-40Z" fill="#1e1e3f"/>
+     <path class="ripples" d="M10 226 q10 -5 20 0 M200 230 q10 -5 20 0 M235 222 q8 -4 16 0" fill="none" stroke="#2e2e5e" stroke-width="2.5" stroke-linecap="round"/>
     
      <!-- falling mail (behind the bird) -->
      <g class="fall">
@@ -547,18 +567,23 @@
      <!-- feet -->
      <path d="M158 194 l-6 6 M160 194 v7 M162 194 l6 6 M174 194 l-6 6 M176 194 v7 M178 194 l6 6" stroke="#ff6b1a" stroke-width="4" stroke-linecap="round"/>
     
+     <g class="pel">
      <!-- tail -->
-     <path d="M205 168 L236 178 L206 186 Z" fill="#d9d6cc" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
+     <path class="tail" d="M205 168 L236 178 L206 186 Z" fill="#d9d6cc" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
      <!-- body -->
      <ellipse cx="172" cy="166" rx="40" ry="30" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="3"/>
      <!-- wing -->
+     <g class="wing">
      <path d="M150 156 Q178 138 212 160 Q196 186 160 180 Q146 172 150 156Z" fill="#d9d6cc" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
      <path d="M168 166 q12 4 26 0 M172 174 q10 3 20 0" fill="none" stroke="#0c0c1d" stroke-width="2" stroke-linecap="round"/>
+     </g>
     
      <!-- neck -->
      <path d="M150 150 Q132 130 140 104" fill="none" stroke="#0c0c1d" stroke-width="23" stroke-linecap="round"/>
      <path d="M150 150 Q132 130 140 104" fill="none" stroke="#f3f1ea" stroke-width="17" stroke-linecap="round"/>
     
+     <g class="phead">
+     <g class="pouch">
      <!-- pouch (lower beak), a bowl that catches the mail -->
      <path d="M134 98 Q118 150 76 132 Q52 120 48 86 L58 88 Q92 104 134 92 Z" fill="#ffb27a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
      <!-- mail already caught, sticking out of the pouch -->
@@ -574,16 +599,21 @@
      <!-- pouch front, drawn over the letters -->
      <path d="M48 86 Q62 118 96 116 Q122 114 134 98 Q118 150 76 132 Q52 120 48 86 Z" fill="#ffb27a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
      <path d="M70 124 q14 6 30 2" fill="none" stroke="#0c0c1d" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+     </g>
      <!-- head -->
      <circle cx="146" cy="88" r="21" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="3"/>
      <!-- upper beak, lifted open -->
+     <g class="ubeak">
      <path d="M130 80 Q96 58 40 54 Q42 62 52 66 Q96 76 132 92 Z" fill="#ff6b1a" stroke="#0c0c1d" stroke-width="3" stroke-linejoin="round"/>
      <path d="M40 54 q-3 6 4 10" fill="none" stroke="#0c0c1d" stroke-width="3" stroke-linecap="round"/>
+     </g>
      <!-- happy eye and cheek -->
      <path d="M144 82 q6 -6 12 0" fill="none" stroke="#0c0c1d" stroke-width="3" stroke-linecap="round"/>
      <circle cx="156" cy="94" r="4" fill="#ff6b1a" opacity=".45"/>
      <!-- little crest -->
-     <path d="M150 68 q4 -10 12 -8 q-6 2 -6 10" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="2.5" stroke-linejoin="round"/>
+     <path class="crest" d="M150 68 q4 -10 12 -8 q-6 2 -6 10" fill="#f3f1ea" stroke="#0c0c1d" stroke-width="2.5" stroke-linejoin="round"/>
+     </g>
+     </g>
     
     </svg>
     <div class="contact-text">

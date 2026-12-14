@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Pelican Comes to Life
+
+- The pelican in Get in Touch now moves, not just the letters. It sways gently on its post, and each time a letter drops into its pouch the beak snaps open and shut, the head gives a little "gulp" nod, and the pouch jiggles under the weight.
+- The wing gives a double flap every few seconds (faster when you hover over the drawing), the tail and the little crest wag, and the water rolls past under the dock.
+- Visitors who turn off motion in their device settings still see a still picture.
+
 ## 2026-12-14 (sandbox) — Pelican Mail Graphic Added to Get in Touch
 
 - The Get in Touch box now opens with an original drawing: a smiling South Florida pelican on a dock post, catching falling letters in its beak pouch. The letters drift down in a gentle loop, in the site's teal, orange and white.
