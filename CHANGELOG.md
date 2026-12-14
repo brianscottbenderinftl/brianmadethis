@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Photo with Vice Mayor Ben Sorensen Added
+
+- Under Highlights → Leadership, the Vice Chair entry now also shows a photo of Brian with Fort Lauderdale Vice Mayor and Commissioner Ben Sorensen, captioned "With Fort Lauderdale Vice Mayor and Commissioner Ben Sorensen, who nominated me to the Education Advisory Board." It sits under the photo with Mayor Trantalis.
+- The name is spelled "Sorensen" and the title "Vice Mayor and Commissioner" to match the City of Fort Lauderdale's own website.
+- The original tall photo was cropped to a square (`img/education-advisory-board-sorensen.webp`) so it fits the card, sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Photo with Commissioner Ben Sorensen Added
 
 - Under Highlights → Leadership, the Vice Chair entry now also shows a photo of Brian with Fort Lauderdale Commissioner Ben Sorensen, captioned "With Fort Lauderdale Commissioner Ben Sorensen, who nominated me to the Education Advisory Board." The spelling of his name follows the City of Fort Lauderdale's website.
