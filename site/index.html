@@ -426,19 +426,19 @@
     <dl class="about-facts">
      <div>
       <dt>Teaches</dt>
-      <dd>Eighth-grade U.S. history in South Florida</dd>
+      <dd>Eighth-grade U.S. history at New River Middle School</dd>
      </div>
      <div>
       <dt>Studying</dt>
-      <dd>Ed.D. in Leadership, American College of Education (dissertation stage)</dd>
+      <dd>Ed.D. in Educational Leadership, American College of Education (dissertation stage)</dd>
      </div>
      <div>
       <dt>Serves As</dt>
-      <dd>Vice Chair of his city’s Education Advisory Board</dd>
+      <dd>Vice Chair, Fort Lauderdale Education Advisory Board</dd>
      </div>
      <div>
       <dt>Based in</dt>
-      <dd>South Florida</dd>
+      <dd>Fort Lauderdale, Florida</dd>
      </div>
     </dl>
     <figure class="hl-photo about-photo">
@@ -457,9 +457,6 @@
       <button type="button" class="dlg-x" id="rmClose" aria-label="Close">×</button>
      </div>
      <div class="dlg-body" id="rmBody">
-      <p>I’m Brian Bender, an eighth-grade U.S. history teacher, educational leader, and history enthusiast based in Fort Lauderdale, Florida. My work sits at the intersection of history education, civic learning, instructional design, and educational leadership. I’m interested in how students encounter the past, how they make sense of the institutions that shape their lives, and how we can create learning experiences that make history feel less like something to memorize and more like something to investigate.</p>
-      <p>My path into education wasn’t exactly traditional. I started as a classroom assistant, working with students with significant and diverse learning needs. That experience shaped the educator I would eventually become. I earned my bachelor’s degree in Exceptional Student Education from Broward College, followed by a Master of Education in Special Education and an Education Specialist degree in Leadership from American College of Education. I’m continuing that academic journey through doctoral studies in Educational Leadership, currently in the dissertation stage of my Ed.D.</p>
-      <p>Today, I teach U.S. history at New River Middle School, a Title I school in Broward County. Working with students from diverse backgrounds and with a wide range of learning needs has fundamentally influenced how I approach teaching, technology, and design. I’m particularly interested in accessibility, student engagement, historical inquiry, and the ways digital environments can make complex ideas more approachable.</p>
       <p class="rm-here" id="rmHere" tabindex="-1">Where You Left Off <span>· scroll up for the start</span></p>
       <h3>Building Experiences, Not Just Websites</h3>
       <p>A lot of my projects begin with a question I want to put to my students. One of my favorites is: “Can a government be run from a tavern?”</p>
@@ -475,7 +472,7 @@
       <p>Outside the classroom, I serve as vice chair of Fort Lauderdale’s <a href="https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Advisory-Boards-Committees-and-Authorities-Agendas-and-Minutes/Education-Advisory-Board" target="_blank" rel="noopener">Education Advisory Board</a>, where I contribute to conversations about education, community priorities, and the relationship between local government and public education.</p>
       <p>I also previously served as a Broward Teachers Union steward at my school, representing and supporting fellow educators. My involvement in professional and community organizations reflects a broader interest in strengthening the institutions that support education, expanding opportunities for students, and building connections between schools and the communities they serve.</p>
       <p>I see educational leadership as something that happens both inside and outside the school building. It involves asking difficult questions, bringing people together, advocating for meaningful improvements, and being willing to participate in the work of making those improvements happen.</p>
-      <h3>So, Why Brian Made This?</h3>
+      <h3>So, Why “Brian Made This”?</h3>
       <p>Because I’m rarely working on just one thing.</p>
       <p>Some days I’m teaching the American Revolution. Other days I’m researching archival records, developing an interactive historical experience, working on an educational initiative, participating in a local policy discussion, or experimenting with a new idea that probably started with a question I couldn’t stop thinking about.</p>
       <p>I enjoy the creative process, the historical detective work, the problem-solving, and the opportunity to turn an idea into something tangible.</p>
@@ -833,6 +830,9 @@
 /* Read More: open the full About statement where the page text stopped */
 (function(){var d=document.getElementById('aboutFull'),o=document.getElementById('rmOpen');if(!d||!o)return;
 var b=document.getElementById('rmBody'),h=document.getElementById('rmHere'),x=document.getElementById('rmClose');
+/* The pop-out starts with the same opening paragraphs shown on the page. They are copied in when it first opens, so the page itself holds only one copy (screen readers and search engines read it once). */
+var filled=false;function fill(){if(filled)return;filled=true;o.parentNode.querySelectorAll(':scope > p').forEach(function(p){b.insertBefore(p.cloneNode(true),h);});}
+o.addEventListener('click',fill);
 if(typeof d.showModal!=='function'){o.addEventListener('click',function(){d.setAttribute('open','');h.focus();});x.addEventListener('click',function(){d.removeAttribute('open');o.focus();});return;}
 o.addEventListener('click',function(){document.documentElement.classList.add('dlg-lock');d.showModal();b.scrollTop=Math.max(0,h.offsetTop-12);h.focus({preventScroll:true});});
 x.addEventListener('click',function(){d.close();});

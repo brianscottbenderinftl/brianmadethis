@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — About Section Cleanup
+
+- The About statement's opening three paragraphs are now in the page only once. The Read More pop-out still starts with them, but it copies them in when it opens, so screen readers and search engines no longer read the same text twice. The pop-out looks and works the same as before.
+- The fact list now names the doctorate the way the statement does: "Ed.D. in Educational Leadership."
+- The fact list no longer switches to "his": it reads "Teaches: Eighth-grade U.S. history at New River Middle School," "Serves As: Vice Chair, Fort Lauderdale Education Advisory Board" and "Based in: Fort Lauderdale, Florida," to match the statement beside it.
+- The pop-out heading "So, Why Brian Made This?" now reads "So, Why “Brian Made This”?" so it's clear it means the site's name.
+
 ## 2026-12-14 (sandbox) — New About Statement with a Read More Pop-Out
 
 - The About section now uses Brian's new statement. The page shows the first three paragraphs (who he is, his path into education, and his teaching at New River Middle School), about the same length as before.
