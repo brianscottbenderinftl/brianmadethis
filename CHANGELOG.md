@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Selma Photo Added
+
+- Under Highlights → Writing and Speaking, the "Sketch It, Don't Etch It" for district colleagues entry now shows a small photo of Brian at the Welcome to Historic Selma sign, captioned "In historic Selma, Alabama." It uses the small layout (caption beside the photo on computers, under it on phones), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Pelican Comes to Life
 
 - The pelican in Get in Touch now moves, not just the letters. It sways gently on its post, and each time a letter drops into its pouch the beak snaps open and shut, the head gives a little "gulp" nod, and the pouch jiggles under the weight.
