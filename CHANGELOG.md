@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Official Education Advisory Board Minutes Linked
+- The Vice Chair line under Leadership now links to the City of Fort Lauderdale's official Education Advisory Board page, where the City Clerk posts every agenda and set of minutes (2025 and 2026), so the link always leads to the newest minutes. Beside it, "Official Agendas and Minutes" goes to the same page, and "October 2026 Approved Minutes (PDF)" keeps the direct link to the October 15, 2026 minutes. Both links were opened and checked on December 14, 2026.
+- In the About section, "Education Advisory Board" now links to that same official page.
+
 ## 2026-12-13 (sandbox) — Email Button in Get in Touch
 
 - Added an "Email Brian" button to Get in Touch, using the Gmail address Brian chose. It opens a new email to him. LinkedIn and Buy Me a Coffee stay beside it.
