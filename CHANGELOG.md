@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-14 (sandbox) — Highlights at the Top, and a One-Line Phone Menu
+## 2026-12-14 — Highlights at the Top, and a One-Line Phone Menu (Published)
 
 - The opening sentence now says the resources are ones Brian researches, writes and designs himself (it said "the free history and civics resources I build").
 - Under the two buttons at the top, a new "At a Glance" list shows four highlights already on the page: National Presenter (National Council for History Education Conference, 2026), Published Op-Ed (South Florida Sun Sentinel, 2026), Inaugural Cohort Fellow (John Adams Presidential Center Teacher Institute) and Vice Chair (Fort Lauderdale Education Advisory Board). It shows two across on computers and one per line on small phones.
