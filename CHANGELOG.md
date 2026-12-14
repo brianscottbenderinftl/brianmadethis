@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Highlights at the Top, and a One-Line Phone Menu
+
+- The opening sentence now says the resources are ones Brian researches, writes and designs himself (it said "the free history and civics resources I build").
+- Under the two buttons at the top, a new "At a Glance" list shows four highlights already on the page: National Presenter (National Council for History Education Conference, 2026), Published Op-Ed (South Florida Sun Sentinel, 2026), Inaugural Cohort Fellow (John Adams Presidential Center Teacher Institute) and Vice Chair (Fort Lauderdale Education Advisory Board). It shows two across on computers and one per line on small phones.
+- On phones, the top menu (Projects, About, Highlights, Speaking, Contact) now fits on one line instead of leaving Contact alone on a second line. Checked on screens from 320 to 1366 pixels wide, with no sideways scrolling.
+
 ## 2026-12-14 — History Capitalized in the About Statement, and Published
 
 - The About statement now says "U.S. History teacher" and "I teach U.S. History at New River Middle School," matching the opening line and fact list.

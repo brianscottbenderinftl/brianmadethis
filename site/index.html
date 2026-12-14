@@ -38,12 +38,13 @@
  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
  header.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 16px;padding:22px 0}
  .mark{white-space:nowrap}
- @media (max-width:620px){nav.top-nav{width:100%;gap:18px;border-top:1px solid var(--line);padding-top:8px}nav.top-nav a{font-size:15px}}
  .mark{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:600 19px var(--serif)}
  .seal{width:40px;height:40px;border-radius:50%;background:var(--red);color:var(--on-accent);display:grid;place-items:center;font:600 15px/1 var(--serif);letter-spacing:.02em}
  nav.top-nav{display:flex;gap:22px;flex-wrap:wrap}
  nav.top-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
  nav.top-nav a:hover{border-color:var(--gold)}
+ @media (max-width:620px){nav.top-nav{width:100%;gap:6px;flex-wrap:nowrap;justify-content:space-between;border-top:1px solid var(--line);padding-top:8px}nav.top-nav a{font-size:15px}}
+ @media (max-width:370px){nav.top-nav a{font-size:13.5px}}
  .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,60px);align-items:center;padding:56px 0 64px;border-bottom:1px solid var(--line)}
  .hero-copy{min-width:0}
  .hero-photo{position:relative;margin:0;background:#f3f0e7;padding:11px 11px 38px;border-radius:2px;transform:rotate(-1.6deg);box-shadow:0 24px 48px -26px rgb(0 0 0/.9),0 0 0 1px rgb(255 255 255/.07)}
@@ -56,6 +57,10 @@
  .eyebrow{font:600 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
  h1{font:400 clamp(44px,6.4vw,88px)/1 var(--serif);letter-spacing:-.02em;margin:0 0 22px}
  h1 em{color:var(--red);text-shadow:0 0 28px rgb(255 107 26/.55)}
+ .creds{list-style:none;margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;max-width:680px}
+ .creds li{font-size:15px;line-height:1.45;color:var(--ink);border-left:3px solid var(--red);padding-left:12px}
+ .creds span{display:block;font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+ @media (max-width:420px){.creds{grid-template-columns:1fr}}
  .lede{font-size:clamp(19px,2.2vw,23px);max-width:680px;color:var(--muted);margin:0 0 30px}
  .btns{display:flex;gap:14px;flex-wrap:wrap}
  .btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:600;text-decoration:none;font-size:17px;min-height:44px}
@@ -285,11 +290,17 @@
    <div class="hero-copy">
     <p class="eyebrow">Brian Bender, M.Ed., Ed.S.</p>
     <h1>Brian <em>Made</em> This.</h1>
-    <p class="lede">I teach eighth-grade U.S. History in Fort Lauderdale, and I’m running for the NCSS Board of Directors. Here you’ll find the free history and civics resources I build, plus my talks, fellowships and leadership work.</p>
+    <p class="lede">I teach eighth-grade U.S. History in Fort Lauderdale, and I’m running for the NCSS Board of Directors. Here you’ll find the free history and civics resources I research, write and design myself, plus my talks, fellowships and leadership work.</p>
     <div class="btns">
      <a class="btn solid" href="#work">See the Work</a>
      <a class="btn line" href="#about">About Brian</a>
     </div>
+    <ul class="creds" aria-label="At a Glance">
+     <li><span>National Presenter</span>National Council for History Education Conference, 2026</li>
+     <li><span>Published Op-Ed</span>South Florida Sun Sentinel, 2026</li>
+     <li><span>Inaugural Cohort Fellow</span>John Adams Presidential Center Teacher Institute</li>
+     <li><span>Vice Chair</span>Fort Lauderdale Education Advisory Board</li>
+    </ul>
    </div>
    <figure class="hero-photo">
     <img src="img/brian-portrait.webp" alt="Brian Bender in a cap at dusk, with the Washington Monument lit up behind him." width="985" height="1000">
