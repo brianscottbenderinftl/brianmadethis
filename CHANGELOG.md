@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Certificate Caption Expanded
+
+- The certificate photo's caption now reads "Receiving a Certificate of Excellence for presenting at the Broward County Public Schools (BCPS) Social Studies Conference."
+
 ## 2026-12-14 (sandbox) — Certificate of Excellence Photo Added
 
 - Under Highlights → Writing and Speaking, the "Sketch It, Don't Etch It" for district colleagues entry now shows a small photo of Brian holding his Certificate of Excellence, captioned "Receiving a Certificate of Excellence." It sits between the entry and the Selma photo. The photo was cropped around Brian, uses the small layout (caption beside the photo on computers), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
