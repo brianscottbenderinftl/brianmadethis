@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Certificate of Excellence Photo Added
+
+- Under Highlights → Writing and Speaking, the "Sketch It, Don't Etch It" for district colleagues entry now shows a small photo of Brian holding his Certificate of Excellence, captioned "Receiving a Certificate of Excellence." It sits between the entry and the Selma photo. The photo was cropped around Brian, uses the small layout (caption beside the photo on computers), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Printed Op-Ed Image Added, With a Larger View
 
 - Under Highlights → Writing and Speaking, the Sun Sentinel op-ed entry now shows a small image of the op-ed as it was printed, with the caption "The op-ed as printed in the Sun Sentinel. Select the image to see it larger."
