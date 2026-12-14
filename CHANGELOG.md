@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Opening Line Names Fort Lauderdale
+
+- The opening sentence at the top of the page now reads "I teach eighth-grade U.S. History in Fort Lauderdale" (it said "U.S. history in South Florida").
+- The "Teaches" line in the About fact list capitalizes History the same way.
+
 ## 2026-12-14 (sandbox) — About Section Cleanup
 
 - The About statement's opening three paragraphs are now in the page only once. The Read More pop-out still starts with them, but it copies them in when it opens, so screen readers and search engines no longer read the same text twice. The pop-out looks and works the same as before.
