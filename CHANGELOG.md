@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Adams Institute Cohort Photo Added
+
+- Under Highlights → Fellowships and Institutes, the John Adams Presidential Center Teacher Institute entry now shows Brian's group photo with the inaugural cohort in front of Faneuil Hall in Boston, with the caption "With the inaugural cohort in front of Faneuil Hall, Boston."
+- The photo (`img/adams-cohort-faneuil-hall.webp`) was resized for the web so it loads quickly, and it only loads when a visitor scrolls near it. It has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Official Education Advisory Board Minutes Linked
 - The Vice Chair line under Leadership now links to the City of Fort Lauderdale's official Education Advisory Board page, where the City Clerk posts every agenda and set of minutes (2025 and 2026), so the link always leads to the newest minutes. Beside it, "Official Agendas and Minutes" goes to the same page, and "October 2026 Approved Minutes (PDF)" keeps the direct link to the October 15, 2026 minutes. Both links were opened and checked on December 14, 2026.
 - In the About section, "Education Advisory Board" now links to that same official page.
