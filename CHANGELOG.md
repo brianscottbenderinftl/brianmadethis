@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — History Capitalized in the About Statement, and Published
+
+- The About statement now says "U.S. History teacher" and "I teach U.S. History at New River Middle School," matching the opening line and fact list.
+- Today's sandbox changes (About cleanup, Fort Lauderdale opening line, and this one) were published to the live site.
+
 ## 2026-12-14 (sandbox) — Opening Line Names Fort Lauderdale
 
 - The opening sentence at the top of the page now reads "I teach eighth-grade U.S. History in Fort Lauderdale" (it said "U.S. history in South Florida").
