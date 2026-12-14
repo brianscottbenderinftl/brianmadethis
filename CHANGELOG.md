@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Selma Caption Capitalized
+
+- The Selma photo's caption now reads "In Historic Selma, Alabama.", with "Historic" capitalized as on the city's welcome sign, at Brian's request.
+
 ## 2026-12-14 (sandbox) — Selma Photo Made Full Width
 
 - The Selma photo under the "Sketch It, Don't Etch It" for district colleagues entry now stretches across the full width of the card, and its caption, "In historic Selma, Alabama.", sits underneath it, matching the Adams cohort photo.
