@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Philadelphia Photo Added Under Project EDGE
+
+- Under Highlights → Fellowships and Institutes, the Project EDGE entry now shows a small photo of Brian in Philadelphia in front of the Philadelphia Museum of Art, captioned "Philadelphia Fun Thanks to Project Edge!" It uses the small layout (caption beside the photo on computers), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Certificate Caption Expanded
 
 - The certificate photo's caption now reads "Receiving a Certificate of Excellence for presenting at the Broward County Public Schools (BCPS) Social Studies Conference."
