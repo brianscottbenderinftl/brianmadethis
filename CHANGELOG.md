@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Education Advisory Board Photo with the Mayor Added
+
+- Under Highlights → Leadership, the Vice Chair entry now shows a photo of Brian beside Fort Lauderdale Mayor Dean Trantalis at an Education Advisory Board meeting, captioned "With Fort Lauderdale Mayor Dean Trantalis at the October 15, 2026 Education Advisory Board meeting." The date comes from the "October 15, 2026 Staff Report" slide on the screen in the photo.
+- The photo (`img/education-advisory-board-mayor.webp`) is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
+
 ## 2026-12-14 (sandbox) — Adams Institute Cohort Photo Added
 
 - Under Highlights → Fellowships and Institutes, the John Adams Presidential Center Teacher Institute entry now shows Brian's group photo with the inaugural cohort in front of Faneuil Hall in Boston, with the caption "With the inaugural cohort in front of Faneuil Hall, Boston."
