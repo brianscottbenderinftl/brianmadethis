@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Printed Op-Ed Image Added, With a Larger View
+
+- Under Highlights → Writing and Speaking, the Sun Sentinel op-ed entry now shows a small image of the op-ed as it was printed, with the caption "The op-ed as printed in the Sun Sentinel. Select the image to see it larger."
+- Selecting the image (by click, tap or keyboard) opens it larger in a pop-out window over the page. The window closes with its Close button, the Escape key, or a click outside the image, and it has a link to open the image at full size in a new tab, which is handy on phones for zooming in.
+
 ## 2026-12-14 (sandbox) — Selma Caption Capitalized
 
 - The Selma photo's caption now reads "In Historic Selma, Alabama.", with "Historic" capitalized as on the city's welcome sign, at Brian's request.
