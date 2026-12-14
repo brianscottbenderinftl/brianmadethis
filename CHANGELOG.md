@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Sorensen Photo Made Smaller
+
+- The photo with Commissioner Ben Sorensen in the Leadership card is now a smaller square (200 pixels wide) with its caption beside it, so it no longer makes the page so long. On narrow phone screens the caption sits under the smaller photo.
+
 ## 2026-12-14 (sandbox) — Photo with Commissioner Ben Sorensen Added
 
 - Under Highlights → Leadership, the Vice Chair entry now also shows a photo of Brian with Fort Lauderdale Commissioner Ben Sorensen, captioned "With Fort Lauderdale Commissioner Ben Sorensen, who nominated me to the Education Advisory Board." The spelling of his name follows the City of Fort Lauderdale's website.

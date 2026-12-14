@@ -168,6 +168,9 @@
  .hl-photo{margin:14px 0 0}
  .hl-photo img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line)}
  .hl-photo figcaption{margin-top:8px;color:var(--muted);font-size:15px;line-height:1.4}
+ .hl-photo.compact{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center}
+ .hl-photo.compact figcaption{margin:0}
+ @media (max-width:420px){.hl-photo.compact{grid-template-columns:1fr}.hl-photo.compact img{max-width:200px}}
  .sk-feature{margin:0 0 24px}
  .sk-kicker{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--teal);margin:0 0 6px}
  .sk-feature h3{font-size:26px;line-height:1.25;margin:0 0 6px}
@@ -464,7 +467,7 @@
         <img src="img/education-advisory-board-mayor.webp" alt="Brian Bender seated beside Fort Lauderdale Mayor Dean Trantalis at a long table during an Education Advisory Board meeting, with laptops and name cards in front of the board members and a screen behind them reading City of Fort Lauderdale, October 15, 2026 Staff Report." width="1400" height="867" loading="lazy">
         <figcaption>With Fort Lauderdale Mayor Dean Trantalis at the October 15, 2026 Education Advisory Board meeting.</figcaption>
        </figure>
-       <figure class="hl-photo">
+       <figure class="hl-photo compact">
         <img src="img/commissioner-sorensen.webp" alt="Brian Bender smiling beside Fort Lauderdale Commissioner Ben Sorensen, who has an arm around his shoulder, with a stage and podium behind them." width="1000" height="1000" loading="lazy">
         <figcaption>With Fort Lauderdale Commissioner Ben Sorensen, who nominated me to the Education Advisory Board.</figcaption>
        </figure>
