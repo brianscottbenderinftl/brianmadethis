@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — Districts Added to the Delmay and Wasserman Schultz Caption
+
+- The caption under the photo in the About section now names each representative's district: Florida House District 101 for Todd Delmay, and Florida's 25th Congressional District for Debbie Wasserman Schultz, the district she represents until the new Congress begins in January 2027.
+
 ## 2026-12-14 (sandbox) — Photo with Rep. Todd Delmay and Rep. Debbie Wasserman Schultz Added
 
 - The About section now ends with a small photo of Brian with Florida State Representative Todd Delmay and U.S. Representative Debbie Wasserman Schultz, captioned with both names, right after the paragraph about his work outside the classroom.
