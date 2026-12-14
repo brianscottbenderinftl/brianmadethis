@@ -115,6 +115,23 @@
  .about-facts dt{font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
  .about-facts dd{margin:3px 0 0;font-size:16px;line-height:1.45}
  .about-photo{max-width:330px;margin-top:24px}
+ .rm-btn{cursor:pointer;background:none;font-family:inherit;margin-top:4px}
+ .about-dlg{width:min(760px,calc(100vw - 24px));max-height:min(86vh,900px);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--deep);color:var(--ink);box-shadow:0 30px 80px -20px rgb(0 0 0/.8)}
+ .about-dlg[open]{display:flex;flex-direction:column}
+ .about-dlg::backdrop{background:rgb(8 8 20/.78)}
+ .dlg-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px 14px 28px;border-bottom:1px solid var(--line)}
+ .dlg-head h2{margin:0;font-size:clamp(24px,4vw,32px)}
+ .dlg-x{flex:none;width:44px;height:44px;border-radius:8px;border:2px solid var(--teal);background:none;color:var(--teal);font:400 28px/1 var(--sans);cursor:pointer}
+ .dlg-x:hover{background:var(--teal);color:var(--on-accent)}
+ .dlg-body{position:relative;overflow-y:auto;padding:22px 28px 28px;overscroll-behavior:contain}
+ .dlg-body p{margin:0 0 16px}
+ .dlg-body h3{font:600 22px/1.25 var(--serif);color:var(--red);margin:26px 0 10px}
+ .rm-here{margin:30px 0 0!important;padding-top:14px;border-top:2px dashed var(--teal);font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+ .rm-here span{letter-spacing:.04em;text-transform:none;color:var(--muted);font-weight:400}
+ .rm-here:focus{outline:none}
+ .rm-here + h3{margin-top:8px}
+ html.dlg-lock{overflow:hidden}
+ @media (max-width:640px){.dlg-body{padding:18px 18px 24px}.dlg-head{padding:12px 12px 12px 18px}}
  .contact{background:var(--deep);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:42px 36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
  .contact h2{color:var(--ink)}
  .contact p{margin:0;color:var(--muted);max-width:520px}
@@ -430,10 +447,42 @@
     </figure>
    </div>
    <div>
-    <p>I’m Brian Bender, an eighth-grade U.S. history teacher in South Florida. I started my career in education as a classroom assistant, earned my bachelor’s degree in Exceptional Student Education at Broward College, and went on to earn a master’s in Special Education and an Ed.S. in Leadership at the American College of Education, where I’m now in the dissertation stage of an Ed.D. in Leadership. Teaching students with a wide range of learning needs shaped how I build things. I spend a lot of time thinking about what a student sees when they first open one of my sites, and whether they can figure out where to go from there.</p>
-    <p>A lot of my projects begin with a question I want to put to my students. One of my favorites is “Can a government be run from a tavern?” That became <a href="https://thelongfuse.net/theraleighletters/">The Raleigh Letters</a>, part of my Revolutionary-era teaching site, <a href="https://thelongfuse.net">The Long Fuse</a>. Students investigate what happened when Virginia’s royal governor dissolved the House of Burgesses and its members walked over to the Raleigh Tavern. Could they still speak for the people who elected them? You can get a pretty good argument going in a room full of eighth graders with that one.</p>
-    <p>I like having a hand in the whole project, from writing the history and designing the pages to figuring out why a link that worked five minutes ago suddenly goes nowhere.</p>
-    <p>Outside the classroom, I serve as vice chair of my city’s <a href="https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Advisory-Boards-Committees-and-Authorities-Agendas-and-Minutes/Education-Advisory-Board" target="_blank" rel="noopener">Education Advisory Board</a>. I called this portfolio Brian Made This because it gives me room for whatever I decide to build next.</p>
+    <p>I’m Brian Bender, an eighth-grade U.S. history teacher, educational leader, and history enthusiast based in Fort Lauderdale, Florida. My work sits at the intersection of history education, civic learning, instructional design, and educational leadership. I’m interested in how students encounter the past, how they make sense of the institutions that shape their lives, and how we can create learning experiences that make history feel less like something to memorize and more like something to investigate.</p>
+    <p>My path into education wasn’t exactly traditional. I started as a classroom assistant, working with students with significant and diverse learning needs. That experience shaped the educator I would eventually become. I earned my bachelor’s degree in Exceptional Student Education from Broward College, followed by a Master of Education in Special Education and an Education Specialist degree in Leadership from American College of Education. I’m continuing that academic journey through doctoral studies in Educational Leadership, currently in the dissertation stage of my Ed.D.</p>
+    <p>Today, I teach U.S. history at New River Middle School, a Title I school in Broward County. Working with students from diverse backgrounds and with a wide range of learning needs has fundamentally influenced how I approach teaching, technology, and design. I’m particularly interested in accessibility, student engagement, historical inquiry, and the ways digital environments can make complex ideas more approachable.</p>
+    <button type="button" class="btn line rm-btn" id="rmOpen" aria-haspopup="dialog" aria-controls="aboutFull">Read More <span aria-hidden="true">›</span></button>
+    <dialog class="about-dlg" id="aboutFull" aria-labelledby="aboutFullH">
+     <div class="dlg-head">
+      <h2 id="aboutFullH">About Brian</h2>
+      <button type="button" class="dlg-x" id="rmClose" aria-label="Close">×</button>
+     </div>
+     <div class="dlg-body" id="rmBody">
+      <p>I’m Brian Bender, an eighth-grade U.S. history teacher, educational leader, and history enthusiast based in Fort Lauderdale, Florida. My work sits at the intersection of history education, civic learning, instructional design, and educational leadership. I’m interested in how students encounter the past, how they make sense of the institutions that shape their lives, and how we can create learning experiences that make history feel less like something to memorize and more like something to investigate.</p>
+      <p>My path into education wasn’t exactly traditional. I started as a classroom assistant, working with students with significant and diverse learning needs. That experience shaped the educator I would eventually become. I earned my bachelor’s degree in Exceptional Student Education from Broward College, followed by a Master of Education in Special Education and an Education Specialist degree in Leadership from American College of Education. I’m continuing that academic journey through doctoral studies in Educational Leadership, currently in the dissertation stage of my Ed.D.</p>
+      <p>Today, I teach U.S. history at New River Middle School, a Title I school in Broward County. Working with students from diverse backgrounds and with a wide range of learning needs has fundamentally influenced how I approach teaching, technology, and design. I’m particularly interested in accessibility, student engagement, historical inquiry, and the ways digital environments can make complex ideas more approachable.</p>
+      <p class="rm-here" id="rmHere" tabindex="-1">Where You Left Off <span>· scroll up for the start</span></p>
+      <h3>Building Experiences, Not Just Websites</h3>
+      <p>A lot of my projects begin with a question I want to put to my students. One of my favorites is: “Can a government be run from a tavern?”</p>
+      <p>That question became <a href="https://thelongfuse.net/theraleighletters/">The Raleigh Letters</a>, part of my Revolutionary-era teaching project, <a href="https://thelongfuse.net/">The Long Fuse</a>. Students investigate what happened when Virginia’s royal governor dissolved the House of Burgesses and its members relocated to the Raleigh Tavern. Could representatives continue speaking for the people who elected them after the government they belonged to was dissolved? What makes a legislature legitimate? And when does resistance become an act of representation?</p>
+      <p>I enjoy creating experiences that put students inside these historical questions rather than simply presenting them with the answers.</p>
+      <p>I’m particularly interested in the intersection of historical scholarship, primary sources, digital storytelling, and experiential learning. My projects often involve historical research, custom-written narratives, interactive web experiences, visual design, and the occasional deep dive into the code behind it all. I like having a hand in the entire process, from researching the history and designing the pages to figuring out why a link that worked five minutes ago suddenly goes nowhere.</p>
+      <h3>History Education Beyond the Classroom</h3>
+      <p>My work extends beyond my own classroom. I’ve been fortunate to participate in nationally supported history education initiatives, including Project EDGE (Engaging Dialogue through Global Encounters), funded through the National Council for History Education and the U.S. Department of Education, and the History Education for Revolutionary Origins (HERO) initiative.</p>
+      <p>Through these experiences, I’ve had opportunities to deepen my historical knowledge, participate in professional learning, collaborate with educators, and explore new approaches to teaching America’s founding and the broader historical experiences that shaped the nation.</p>
+      <p>I’m also an active member of the National Council for History Education and have been selected to present at its Diasporas conference. My presentation, “Sketch It, Don’t Etch It: Teaching Diaspora Through Maritime Technology and Primary Sources,” explores ways to use material culture, technology, and historical evidence to help students investigate the experiences of diasporic communities.</p>
+      <p>I’m especially interested in making history education more inclusive, engaging, and relevant to the civic lives of students. I believe students deserve opportunities to encounter multiple perspectives, question historical narratives, examine evidence, and develop the skills necessary to participate meaningfully in a democratic society.</p>
+      <h3>Leadership and Civic Engagement</h3>
+      <p>Outside the classroom, I serve as vice chair of Fort Lauderdale’s <a href="https://www.fortlauderdale.gov/Government/Departments/City-Clerks-Office/Advisory-Boards-Committees-and-Authorities-Agendas-and-Minutes/Education-Advisory-Board" target="_blank" rel="noopener">Education Advisory Board</a>, where I contribute to conversations about education, community priorities, and the relationship between local government and public education.</p>
+      <p>I also previously served as a Broward Teachers Union steward at my school, representing and supporting fellow educators. My involvement in professional and community organizations reflects a broader interest in strengthening the institutions that support education, expanding opportunities for students, and building connections between schools and the communities they serve.</p>
+      <p>I see educational leadership as something that happens both inside and outside the school building. It involves asking difficult questions, bringing people together, advocating for meaningful improvements, and being willing to participate in the work of making those improvements happen.</p>
+      <h3>So, Why Brian Made This?</h3>
+      <p>Because I’m rarely working on just one thing.</p>
+      <p>Some days I’m teaching the American Revolution. Other days I’m researching archival records, developing an interactive historical experience, working on an educational initiative, participating in a local policy discussion, or experimenting with a new idea that probably started with a question I couldn’t stop thinking about.</p>
+      <p>I enjoy the creative process, the historical detective work, the problem-solving, and the opportunity to turn an idea into something tangible.</p>
+      <p>I called this portfolio Brian Made This because it gives me room for all of it. It’s a collection of the things I’ve built, the questions I’ve explored, the work I’ve contributed to, and whatever I decide to create next.</p>
+      <p>And there’s usually something next.</p>
+     </div>
+    </dialog>
    </div>
   </div>
  </section>
@@ -778,6 +827,17 @@
     if(document.fullscreenElement)document.exitFullscreen();else reader.requestFullscreen();
   });
   document.addEventListener('fullscreenchange',function(){full.textContent=document.fullscreenElement?'Exit Full Screen':'Full Screen';});
+})();
+</script>
+<script>
+/* Read More: open the full About statement where the page text stopped */
+(function(){var d=document.getElementById('aboutFull'),o=document.getElementById('rmOpen');if(!d||!o)return;
+var b=document.getElementById('rmBody'),h=document.getElementById('rmHere'),x=document.getElementById('rmClose');
+if(typeof d.showModal!=='function'){o.addEventListener('click',function(){d.setAttribute('open','');h.focus();});x.addEventListener('click',function(){d.removeAttribute('open');o.focus();});return;}
+o.addEventListener('click',function(){document.documentElement.classList.add('dlg-lock');d.showModal();b.scrollTop=Math.max(0,h.offsetTop-12);h.focus({preventScroll:true});});
+x.addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});
+d.addEventListener('close',function(){document.documentElement.classList.remove('dlg-lock');o.focus({preventScroll:true});});
 })();
 </script>
 </body>

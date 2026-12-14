@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-14 (sandbox) — New About Statement with a Read More Pop-Out
+
+- The About section now uses Brian's new statement. The page shows the first three paragraphs (who he is, his path into education, and his teaching at New River Middle School), about the same length as before.
+- A Read More button under them opens the whole statement in a pop-out window, already scrolled to "Building Experiences, Not Just Websites," the point where the page text stopped. A small "Where You Left Off" line marks the spot, and readers can scroll up to see the start.
+- Closing the pop-out (the X button, the Esc key, or clicking outside it) puts the reader back exactly where they were on the page. It works with a keyboard and screen readers, and fits phone screens without sideways scrolling.
+- The fact list beside the statement ("Based in South Florida" and the others) and the photo were not changed.
+
 ## 2026-12-14 (sandbox) — Philadelphia Photo Added Under Project EDGE
 
 - Under Highlights → Fellowships and Institutes, the Project EDGE entry now shows a small photo of Brian in Philadelphia in front of the Philadelphia Museum of Art, captioned "Philadelphia Fun Thanks to Project Edge!" It uses the small layout (caption beside the photo on computers), is sized for the web, loads only when a visitor scrolls near it, and has a written description for screen readers.
