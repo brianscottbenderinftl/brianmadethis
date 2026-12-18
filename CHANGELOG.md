@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-17 (sandbox) — Election of 1800 Documentary Redesign
+
+- The whole lesson has a new dark, cinematic "documentary" look: deep navy backgrounds, gold accents, film grain, new title fonts (Cormorant Garamond and Cinzel) and soft fade-in motion (turned off for people who set their device to reduce motion).
+- Eleven chapter paintings made in Canva now sit behind the start screen and each chapter: the balance scale, the 1790s cabinet room, the print shop, the campaign desk, the electors' certificates, winter Washington, the candlelit House chamber, the unfinished Capitol, Adams's carriage, the morning after and the empty courthouse.
+- Public-domain portraits of Jefferson, Burr, Adams and Hamilton replace their initials in Chapter 1, Chapter 8, Who's Who and a new "Jefferson 73 / Burr 73" line on the start screen. Credits are listed under Sources on the teacher page.
+- New link-preview image (social-preview.jpg) made in Canva.
+- No story wording or narration changed.
+
 ## 2026-12-17 — Election of 1800 Answer Key and Two-Day Plan (Published)
 
 - The answer key for "Who Was Talking Trash, and When?" now names each quote and its date instead of saying "the first four lines came before the tie." Students see the quotes in mixed order, so the old wording was easy to misread.
