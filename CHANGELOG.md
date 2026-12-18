@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-17 (sandbox) — Election of 1800 Answer Key and Two-Day Plan
+## 2026-12-17 — Election of 1800 Answer Key and Two-Day Plan (Published)
 
 - The answer key for "Who Was Talking Trash, and When?" now names each quote and its date instead of saying "the first four lines came before the tie." Students see the quotes in mixed order, so the old wording was easy to misread.
 - The teacher page's "A 50-Minute Plan" is now "Two 50-Minute Days." Day 1 covers the crisis and ends with the class sentence, exit ticket and second vote. Day 2 covers the Epilogue, What the Story Leaves Out and Past Meets Present, which the old plan left out. No story wording or narration changed.
