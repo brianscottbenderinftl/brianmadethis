@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 (sandbox) — Election of 1800 Footer Removed
+
+- The credit line at the bottom of every Election of 1800 screen was removed at Brian's request. His full credit (M.Ed., Ed.S., email and LinkedIn) is still on the lesson's start screen, and "A teacher resource by Brian Bender" is still under the title on every screen.
+
 ## 2026-12-17 (sandbox) — The Election of 1800 Added
 
 - New lesson site at brianmadethis.com/electionof1800: The Election of 1800, a projector-ready lesson in eight chapters narrated by Brian, with the Break the Tie House-vote activity, a glossary, a Who's Who panel and a teacher page. Its 11 narration recordings are in its audio folder.
