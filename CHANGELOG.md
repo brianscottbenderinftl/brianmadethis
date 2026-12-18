@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-17 (sandbox) — Election of 1800 Documentary Redesign
+## 2026-12-17 — Election of 1800 Documentary Redesign (Published)
 
 - The whole lesson has a new dark, cinematic "documentary" look: deep navy backgrounds, gold accents, film grain, new title fonts (Cormorant Garamond and Cinzel) and soft fade-in motion (turned off for people who set their device to reduce motion).
 - Eleven chapter paintings made in Canva now sit behind the start screen and each chapter: the balance scale, the 1790s cabinet room, the print shop, the campaign desk, the electors' certificates, winter Washington, the candlelit House chamber, the unfinished Capitol, Adams's carriage, the morning after and the empty courthouse.
