@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 (sandbox) — The Election of 1800 Added
+
+- New lesson site at brianmadethis.com/electionof1800: The Election of 1800, a projector-ready lesson in eight chapters narrated by Brian, with the Break the Tie House-vote activity, a glossary, a Who's Who panel and a teacher page. Its 11 narration recordings are in its audio folder.
+- Projects now has a card for it, placed after A House Dividing, with the brass-scale title image and an Open the Lesson button.
+
 ## 2026-12-14 — Highlights at the Top, and a One-Line Phone Menu (Published)
 
 - The opening sentence now says the resources are ones Brian researches, writes and designs himself (it said "the free history and civics resources I build").
