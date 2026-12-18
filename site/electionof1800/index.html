@@ -75,7 +75,7 @@ main>section:focus{outline:none}
 <section id="home" tabindex="-1" data-t="Start">
 <div class="hero"><div><h1>The Election of <i>1800</i></h1><svg class="orn"><use href="#orn"/></svg>
 <p class="lead" style="margin:.9rem 0 1rem">Seventy-three votes each. Thirty-six ballots. Can your class break the tie?</p>
-<a class="btn" style="text-decoration:none;display:inline-flex;align-items:center;font-size:1.3rem" href="#hook">Begin the story</a>
+
 <div class="credit">A teaching resource created by<br><b>Brian Bender, M.Ed., Ed.S.</b><br><a href="mailto:bscottbender@gmail.com">bscottbender@gmail.com</a> <button class="tool" id="bMail">Copy email</button> <a href="https://www.linkedin.com/in/brianscottbenderftl/" target="_blank" rel="noopener">LinkedIn</a><br><i>As with all projects, any input, revisions, questions, or comments can be addressed to my email.</i></div></div>
 <svg class="scale" id="sc0" viewBox="0 0 760 740" role="img" aria-label="A brass balance scale, perfectly level, with 73 votes for Jefferson on one side and 73 for Burr on the other"></svg></div>
 </section>
@@ -477,7 +477,7 @@ const menu=o=>{$('menu').hidden=!o;$('bMenu').setAttribute('aria-expanded',o)};
 function rib(sec){const st=sec.querySelector('.story'),e=st?+st.dataset.era:-1;$('rib').querySelectorAll('span').forEach((s,i)=>{s.className=i===e?'now':i<e?'past':''});$('rib').hidden=e<0}
 function show(){const id=SEC.some(s=>s.id===location.hash.slice(1))?location.hash.slice(1):'home',i=SEC.findIndex(s=>s.id===id);if(id===cur)return;const first=!cur;if(cur&&!quiet)prev={id:cur,y:scrollY};$('back').hidden=quiet||first;quiet=false;hush();cur=id;rib(SEC[i]);SEC.forEach(s=>s.classList.toggle('on',s.id===id));$('menu').querySelectorAll('a').forEach((a,k)=>k===i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('where').textContent=`${i+1} of ${SEC.length} · ${SEC[i].dataset.t}`;$('pv').disabled=!i;$('nx').disabled=i===SEC.length-1;scrollTo(0,0);if(!first)SEC[i].focus({preventScroll:true})}
 const step=d=>{const i=SEC.findIndex(s=>s.id===cur)+d;if(SEC[i]){quiet=true;location.hash=SEC[i].id}};
-$('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);document.querySelector('a[href="#hook"]').addEventListener('click',()=>quiet=true);
+$('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);
 $('bMenu').onclick=e=>{e.stopPropagation();menu($('menu').hidden)};
 $('menu').onclick=e=>{const a=e.target.closest('a');if(!a)return;if('top'in a.dataset){e.preventDefault();scrollTo(0,0)}menu(false)};
 document.addEventListener('click',e=>{if(!e.target.closest('#menu'))menu(false);const j=e.target.closest('[data-j]');if(j){e.preventDefault();$(j.dataset.j).scrollIntoView()}});
